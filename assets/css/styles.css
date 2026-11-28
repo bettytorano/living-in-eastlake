@@ -1300,3 +1300,4 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 }
 /* About: new waist-up photo */
 #story .photo-frame.portrait picture { display: block; }
+@media (min-width: 861px) { #story .split { align-items: start; } #story .photo-frame.portrait { margin-top: 10px; } }
