@@ -1254,3 +1254,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
       var(--brand);
   }
 }
+@media (max-width: 520px) {
+  .hv2-eyebrow { letter-spacing: .2em; font-size: .74rem; }
+  .hv2-eyebrow::before, .hv2-eyebrow::after { width: 24px; }
+}
