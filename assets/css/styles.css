@@ -1275,3 +1275,16 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .hv2-grid { grid-template-columns: 1fr; gap: 24px; }
   .hero-home.hero-v2 .hv2-cards { margin-top: 0; }
 }
+/* Home banner v2: bigger photo that runs behind the cards to the bottom of the banner */
+.hero-home.hero-v2 { position: relative; overflow: hidden; padding-bottom: 40px; }
+.hv2-grid { grid-template-columns: 440px 1fr; gap: 40px; }
+.hv2-photo { position: relative; z-index: 0; margin-bottom: -150px; }
+.hv2-photo img { width: 100%; height: auto; }
+.hero-home .hv2-copy { padding-bottom: 40px; }
+.hero-home.hero-v2 .hv2-cards { position: relative; z-index: 2; }
+@media (max-width: 1100px) { .hv2-grid { grid-template-columns: 360px 1fr; } }
+@media (max-width: 900px) {
+  .hv2-grid { grid-template-columns: 1fr; gap: 20px; }
+  .hv2-photo { width: 300px; margin-bottom: -70px; }
+  .hero-home .hv2-copy { padding-bottom: 0; }
+}
