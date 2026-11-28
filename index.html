@@ -20,7 +20,7 @@
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Great+Vibes&display=swap" rel="stylesheet"></noscript>
   <link rel="preload" as="image" href="/assets/img/hero-eastlake-900.jpg" media="(max-width: 900px)" fetchpriority="high">
   <link rel="preload" as="image" href="/assets/img/hero-eastlake.jpg" media="(min-width: 901px)" fetchpriority="high">
-  <link rel="stylesheet" href="/assets/css/styles.css?v=119">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=120">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'">
   <!-- Meta Pixel (dataset "Betty Torano Homes") and Google Analytics 4 (property "SellingEastlake.com").
        Both start recording right away; their scripts download after the page is up (first scroll/tap or 3.5 s after load). -->
@@ -242,21 +242,23 @@
   </div>
 </header>
 <main>
-<section class="hero hero-home">
-  <div class="wrap hero-grid">
-    <div class="hero-copy">
-      <p class="hero-name">Betty Torano</p>
-      <p class="hero-role">Eastlake REALTOR® · Resident since 1987</p>
-      <h1>Find Your Place<br><em>in Eastlake.</em></h1>
+<section class="hero hero-home hero-v2">
+  <div class="wrap hv2-grid">
+    <figure class="hv2-photo">
+      <picture><source srcset="/assets/img/betty-torano-door.webp" type="image/webp"><img src="/assets/img/betty-torano-door.jpg" alt="Betty Torano, Eastlake REALTOR® and resident since 1987" width="560" height="700" fetchpriority="high"></picture>
+    </figure>
+    <div class="hero-copy hv2-copy">
+      <p class="hv2-eyebrow"><span>Eastlake · Chula Vista</span></p>
+      <h1>Find Your Place <em>in Eastlake.</em></h1>
+      <p class="hv2-sub">Betty Torano · Eastlake REALTOR® · Resident since 1987</p>
       <p class="lead">Selling, buying or just curious? I know Eastlake street by street, and I'll help you plan your next move.</p>
-      <div class="btn-row">
-        <a class="btn btn-square" href="/home-value">What's my home worth? <span aria-hidden="true">↗</span></a>
-        <a class="btn btn-square btn-outline-light" href="https://bettytorano.com/neighborhood/158384753/eastlake" rel="noopener">Search Eastlake homes <span aria-hidden="true">↗</span></a>
-      </div>
+      <div class="btn-row"><a class="btn btn-square" href="/contact">Let's talk real estate <span aria-hidden="true">→</span></a></div>
     </div>
-    <div class="hero-portrait">
-      <picture><source srcset="/assets/img/betty-torano.webp" type="image/webp"><img src="/assets/img/betty-torano.png" alt="Betty Torano, Eastlake REALTOR® and resident since 1987" width="500" height="800" fetchpriority="high"></picture>
-    </div>
+  </div>
+  <div class="wrap hv2-cards">
+    <a class="hv2-card" href="/home-value"><span class="hv2-k">Sell</span><span class="hv2-t">What's my home worth?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hv2-card" href="https://bettytorano.com/neighborhood/158384753/eastlake" rel="noopener"><span class="hv2-k">Buy</span><span class="hv2-t">Search Eastlake homes</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <a class="hv2-card" href="/life-in-eastlake"><span class="hv2-k">Explore</span><span class="hv2-t">Life in Eastlake</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </section>
 
