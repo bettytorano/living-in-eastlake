@@ -1298,3 +1298,5 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .hv2-photo { position: absolute; left: 0; bottom: 0; width: 500px; margin: 0; }
   .hero-home .hv2-copy { margin-left: calc(500px - max(20px, (100vw - 1120px) / 2 + 20px)); padding-bottom: 40px; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
 }
+/* About: new waist-up photo */
+#story .photo-frame.portrait picture { display: block; }
