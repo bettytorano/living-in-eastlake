@@ -1259,3 +1259,15 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .hv2-eyebrow::before, .hv2-eyebrow::after { width: 22px; flex: none; }
   .hv2-eyebrow span { white-space: nowrap; }
 }
+/* Home banner v2: waist-up cutout that blends into the lake photo */
+.hero-home.hero-v2 { padding-top: 40px; }
+.hv2-grid { grid-template-columns: 360px 1fr; align-items: end; }
+.hv2-photo { padding: 0; background: none; border-radius: 0; box-shadow: none; outline: 0; align-self: end; }
+.hv2-photo img { border-radius: 0; filter: drop-shadow(0 12px 24px rgba(0,0,0,.30)); }
+.hero-home .hv2-copy { padding-bottom: 36px; }
+.hero-home.hero-v2 .hv2-cards { margin-top: 0; position: relative; z-index: 1; }
+@media (max-width: 900px) {
+  .hero-home.hero-v2 { padding-top: 48px; }
+  .hv2-photo { width: 260px; }
+  .hero-home .hv2-copy { padding-bottom: 0; }
+}
