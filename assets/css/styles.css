@@ -1223,7 +1223,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .hero-home.hero-v2 {
   padding: 64px 0 56px;
   background:
-    linear-gradient(90deg, rgba(16,52,95,.88) 0%, rgba(43,94,158,.72) 45%, rgba(43,94,158,.35) 100%),
+    linear-gradient(90deg, rgba(16,52,95,.88) 0%, rgba(43,94,158,.78) 50%, rgba(43,94,158,.52) 100%),
     linear-gradient(180deg, rgba(16,52,95,0) 55%, rgba(16,52,95,.55) 100%),
     url("../img/hero-eastlake.jpg") center 60%/cover no-repeat,
     var(--brand);
