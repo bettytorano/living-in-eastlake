@@ -1271,3 +1271,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .hv2-photo { width: 260px; }
   .hero-home .hv2-copy { padding-bottom: 0; }
 }
+@media (max-width: 900px) {
+  .hv2-grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero-home.hero-v2 .hv2-cards { margin-top: 0; }
+}
