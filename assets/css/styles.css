@@ -1292,3 +1292,9 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .hv2-grid { grid-template-columns: 500px 1fr; gap: 32px; }
   .hv2-photo { margin-bottom: -134px; margin-left: -30px; }
 }
+/* Home banner v2: photo pinned to the far left edge of the banner on computers */
+@media (min-width: 1101px) {
+  .hv2-grid { display: block; }
+  .hv2-photo { position: absolute; left: 0; bottom: 0; width: 500px; margin: 0; }
+  .hero-home .hv2-copy { margin-left: calc(500px - max(20px, (100vw - 1120px) / 2 + 20px)); padding-bottom: 40px; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; }
+}
