@@ -1312,3 +1312,8 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .rest-index li a { text-decoration: none; color: var(--ink); font-weight: 600; }
 .rest-index li a:hover { color: var(--brand); text-decoration: underline; }
 .rest-where { font-size: .78rem; color: var(--muted); }
+/* FAQ page (Dec 11, 2026) */
+.faq-more { margin-top: 18px; font-weight: 600; }
+.faq-more a { color: var(--brand); text-decoration: none; }
+.faq-more a:hover { text-decoration: underline; }
+.faq-jump a { font-size: 1rem; }
