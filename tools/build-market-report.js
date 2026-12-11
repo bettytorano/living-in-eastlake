@@ -163,4 +163,30 @@ ${FAQ.map(([q, a]) => `    <details>\n      <summary>${esc(q)}</summary>\n      
 
 const out = head + schema + header + main + tail;
 fs.writeFileSync(path.join(ROOT, "eastlake-market-report.html"), out);
+// ---------- home page banner (index.html, between market-band markers) ----------
+const band = `<!-- market-band:start -->
+<section class="mkt-band" aria-label="Eastlake market this month">
+  <div class="wrap mkt-band-inner">
+    <div class="mkt-band-head">
+      <span class="eyebrow">Eastlake market · ${esc(D.month)}</span>
+      <h2>What Eastlake Homes Sold For Last Month</h2>
+    </div>
+    <dl class="mkt-band-stats">
+      <div><dt>Median sale price</dt><dd>${money(O.median_price)}</dd></div>
+      <div><dt>Homes sold</dt><dd>${num(O.homes_sold)}</dd></div>
+      <div><dt>Median days on market</dt><dd>${has(O.median_dom) ? num(O.median_dom) : "—"}</dd></div>
+    </dl>
+    <a class="btn btn-square" href="/eastlake-market-report">See the full report <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+<!-- market-band:end -->`;
+const idxPath = path.join(ROOT, "index.html");
+let idx = fs.readFileSync(idxPath, "utf8");
+const bandRe = /<!-- market-band:start -->[\s\S]*?<!-- market-band:end -->/;
+if (bandRe.test(idx)) {
+  if (!missing) idx = idx.replace(bandRe, band);
+  else idx = idx.replace(bandRe, "<!-- market-band:start -->\n<!-- market-band:end -->");
+  fs.writeFileSync(idxPath, idx);
+} else console.warn("WARNING: market-band markers not found in index.html");
+
 console.log("ok", D.month, missing ? "(EMPTY NUMBERS - preview only)" : "");
