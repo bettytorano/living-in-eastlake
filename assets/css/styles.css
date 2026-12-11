@@ -1347,3 +1347,21 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 @media (max-width: 900px) { .faq-tiles { grid-template-columns: repeat(2, 1fr); } .faq-banner { height: 220px; } .faq-banner-betty { height: 100%; right: 0; } }
 @media (max-width: 520px) { .faq-tiles { gap: 10px; } .faq-tile-text { font-size: 1.02rem; left: 10px; right: 10px; bottom: 10px; } .faq-banner { height: 190px; } .faq-banner-text { left: 18px; bottom: 18px; } .faq-hero { min-height: 70vh; } .faq-hero-inner { padding-top: 110px; padding-bottom: 40px; } }
 @media (prefers-reduced-motion: reduce) { .faq-hero-img, .faq-banner > img { animation: none; } }
+/* FAQ page: clearer topic cards + search (Dec 11, 2026) */
+.faq-search { margin: 22px 0 8px; max-width: 640px; }
+.faq-search label { display: block; font-weight: 700; color: var(--ink); margin-bottom: 8px; }
+.faq-search input { width: 100%; box-sizing: border-box; font-size: 1.05rem; padding: 14px 16px; border: 2px solid #e3c77a; background: #fff; color: var(--ink); }
+.faq-search input:focus { outline: 3px solid rgba(54,112,189,.35); outline-offset: 1px; }
+.faq-search-status { min-height: 1.4em; margin: 8px 0 0; font-weight: 600; color: var(--brand); }
+.faq-browse { margin: 18px 0 0; font-weight: 700; color: var(--ink); }
+.faq-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 14px; }
+.faq-card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-top: 3px solid #e3c77a; text-decoration: none; color: var(--ink); box-shadow: 0 8px 20px rgba(54,112,189,.08); transition: transform .2s ease, box-shadow .2s ease; }
+.faq-card:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(54,112,189,.16); }
+.faq-card img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; display: block; }
+.faq-card-body { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px 18px; flex: 1; }
+.faq-card-body strong { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--brand-dark); line-height: 1.2; }
+.faq-card-body span { font-size: .93rem; color: var(--muted); line-height: 1.45; }
+.faq-card-body em { margin-top: auto; padding-top: 8px; font-style: normal; font-weight: 700; color: var(--brand); }
+.faq-banner-betty { height: 94%; bottom: 0; }
+@media (max-width: 900px) { .faq-cards { grid-template-columns: repeat(2, 1fr); } .faq-banner-betty { height: 92%; } }
+@media (max-width: 560px) { .faq-cards { grid-template-columns: 1fr; } .faq-card { flex-direction: row; } .faq-card img { width: 112px; aspect-ratio: auto; height: auto; min-height: 100%; } .faq-card-body { padding: 12px 14px; } .faq-card-body strong { font-size: 1.12rem; } .faq-card-body span { font-size: .85rem; } }

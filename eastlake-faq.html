@@ -18,7 +18,7 @@
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"></noscript>
-  <link rel="stylesheet" href="/assets/css/styles.css?v=131">
+  <link rel="stylesheet" href="/assets/css/styles.css?v=132">
   <!-- Meta Pixel (dataset "Betty Torano Homes") and Google Analytics 4 (property "SellingEastlake.com").
        Both start recording right away; their scripts download after the page is up (first scroll/tap or 3.5 s after load). -->
   <script>
@@ -761,18 +761,24 @@
 
 <section class="section faq-topics">
   <div class="wrap">
-    <span class="eyebrow">Pick a topic</span>
+    <span class="eyebrow">Find your answer</span>
     <h2>What Would You Like to Know?</h2>
-    <div class="faq-tiles">
-      <a class="faq-tile" href="#about"><img src="/assets/img/hero-eastlake.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>8 questions</small>About Eastlake</span></a>
-      <a class="faq-tile" href="#getting-around"><img src="/assets/img/eastlake-woods-aerial-3.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>5 questions</small>Getting Around</span></a>
-      <a class="faq-tile" href="#everyday-life"><img src="/assets/img/eastlake-paddleboat.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>6 questions</small>Things to Do &amp; Everyday Life</span></a>
-      <a class="faq-tile" href="#shopping-dining"><img src="/assets/img/eastlake-village-walk-aerial.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>11 questions</small>Shopping &amp; Dining</span></a>
-      <a class="faq-tile" href="#schools"><img src="/assets/img/eastlake-school-aerial.webp" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>7 questions</small>Schools</span></a>
-      <a class="faq-tile" href="#taxes-hoa"><img src="/assets/img/eastlake-shores-beach.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>11 questions</small>Mello-Roos, HOA Dues &amp; Property Taxes</span></a>
-      <a class="faq-tile" href="#buying"><img src="/assets/img/eastlake-shores-aerial-view.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>3 questions</small>Buying &amp; Moving to Eastlake</span></a>
-      <a class="faq-tile" href="#selling"><img src="/assets/img/eastlake-hills.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>6 questions</small>Selling in Eastlake</span></a>
-      <a class="faq-tile" href="#betty"><img src="/assets/img/eastlake-shores-bridge.jpg" alt="" loading="lazy" width="600" height="400"><span class="faq-tile-text"><small>3 questions</small>About Betty Torano</span></a>
+    <div class="faq-search">
+      <label for="faq-q">Search all 60 questions</label>
+      <input id="faq-q" type="search" placeholder="Try “Mello-Roos”, “schools” or “Trader Joe's”" autocomplete="off">
+      <p class="faq-search-status" id="faq-status" aria-live="polite"></p>
+    </div>
+    <p class="faq-browse">Or choose a topic:</p>
+    <div class="faq-cards">
+      <a class="faq-card" href="#about"><img src="/assets/img/hero-eastlake.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>About Eastlake</strong><span>City and ZIP codes, the neighborhoods, HOAs, new homes, home prices, weather and crime reports</span><em>See 8 questions →</em></span></a>
+      <a class="faq-card" href="#getting-around"><img src="/assets/img/eastlake-woods-aerial-3.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Getting Around</strong><span>Drive times to downtown, the airport, the border, military bases and beaches, plus public transit</span><em>See 5 questions →</em></span></a>
+      <a class="faq-card" href="#everyday-life"><img src="/assets/img/eastlake-paddleboat.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Things to Do &amp; Everyday Life</strong><span>Things to do, the lake, HOA amenities, dog parks, hospitals and kids' activities</span><em>See 6 questions →</em></span></a>
+      <a class="faq-card" href="#shopping-dining"><img src="/assets/img/eastlake-village-walk-aerial.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Shopping &amp; Dining</strong><span>Shopping centers, Trader Joe's, Target, Walmart and where to eat</span><em>See 11 questions →</em></span></a>
+      <a class="faq-card" href="#schools"><img src="/assets/img/eastlake-school-aerial.webp" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Schools</strong><span>School districts, elementary, middle and high schools, and how to find your assigned school</span><em>See 7 questions →</em></span></a>
+      <a class="faq-card" href="#taxes-hoa"><img src="/assets/img/eastlake-shores-beach.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Mello-Roos, HOA Dues &amp; Property Taxes</strong><span>What Mello-Roos is, how to look it up, HOA dues, property taxes and monthly costs</span><em>See 11 questions →</em></span></a>
+      <a class="faq-card" href="#buying"><img src="/assets/img/eastlake-shores-aerial-view.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Buying &amp; Moving to Eastlake</strong><span>VA loans, buying from out of town and comparing the monthly cost of two homes</span><em>See 3 questions →</em></span></a>
+      <a class="faq-card" href="#selling"><img src="/assets/img/eastlake-hills.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>Selling in Eastlake</strong><span>Home value, disclosures, staging, time to sell, and senior, probate and trust sales</span><em>See 6 questions →</em></span></a>
+      <a class="faq-card" href="#betty"><img src="/assets/img/eastlake-shores-bridge.jpg" alt="" loading="lazy" width="600" height="338"><span class="faq-card-body"><strong>About Betty Torano</strong><span>Betty's years in Eastlake, the areas she serves and how to reach her</span><em>See 3 questions →</em></span></a>
     </div>
   </div>
 </section>
@@ -1098,6 +1104,28 @@
   </div>
 </section>
 <!-- faq:end -->
+
+<script>
+(function(){
+  var input=document.getElementById("faq-q"), status=document.getElementById("faq-status");
+  if(!input) return;
+  var groups=[].slice.call(document.querySelectorAll(".faq-group"));
+  input.addEventListener("input", function(){
+    var q=input.value.trim().toLowerCase(), hits=0;
+    groups.forEach(function(g){
+      var shown=0;
+      [].slice.call(g.querySelectorAll("details")).forEach(function(d){
+        var match=!q || d.textContent.toLowerCase().indexOf(q)>-1;
+        d.hidden=!match; if(q) d.open=match;
+        if(match) shown++;
+      });
+      g.hidden=shown===0; hits+=shown;
+    });
+    if(!q){ groups.forEach(function(g){ [].slice.call(g.querySelectorAll("details")).forEach(function(d){ d.open=false; }); }); status.textContent=""; return; }
+    status.textContent = hits ? hits + (hits===1?" question matches. Scroll down to read it.":" questions match. Scroll down to read them.") : "No questions match. Try another word, or ask Betty directly.";
+  });
+})();
+</script>
 
 <section class="section alt">
   <div class="wrap split">
