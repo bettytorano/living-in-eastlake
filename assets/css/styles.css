@@ -1413,3 +1413,9 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 @media (max-width: 520px) { .mkt-band-stats { gap: 10px; } .mkt-band-stats dd { font-size: 1.35rem; } .mkt-band-stats dt { font-size: .62rem; letter-spacing: .06em; } }
 .mk-active { margin: 18px 0 0; font-size: 1rem; color: var(--ink); }
 .mk-active strong { font-family: var(--serif); font-size: 1.3rem; color: var(--brand-dark); }
+/* Betty's Take photo: larger, sits on the section's bottom edge (Dec 11, 2026) */
+#bettys-take { padding-bottom: 0; }
+#bettys-take .mk-take { grid-template-columns: 320px 1fr; align-items: end; }
+#bettys-take .mk-take > div { padding-bottom: 72px; align-self: center; }
+@media (max-width: 900px) { #bettys-take .mk-take { grid-template-columns: 220px 1fr; } #bettys-take .mk-take > div { padding-bottom: 56px; } }
+@media (max-width: 520px) { #bettys-take .mk-take { grid-template-columns: 1fr; } #bettys-take .mk-take-photo { order: 2; max-width: 240px; margin: 0 auto; } #bettys-take .mk-take > div { padding-bottom: 0; } }

@@ -22,7 +22,7 @@ const change = (v, unit = "%") => {
 };
 
 const O = D.overall;
-const missing = [O.median_price, O.homes_sold, O.median_dom].some((v) => !has(v));
+const missing = [O.median_price, O.homes_sold, O.avg_dom].some((v) => !has(v));
 if (missing) console.warn("WARNING: overall numbers are empty. Preview only, do not publish.");
 
 const TITLE = `Eastlake Real Estate Market Report: ${D.month}`;
@@ -32,7 +32,7 @@ const URL = "https://sellingeastlake.com/eastlake-market-report";
 const tiles = [
   ["Median sale price", money(O.median_price), change(O.median_price_yoy)],
   ["Homes sold", num(O.homes_sold), change(O.homes_sold_yoy)],
-  ["Median days on market", has(O.median_dom) ? num(O.median_dom) + " days" : "—", has(O.median_dom_lastyear) ? `<span class="mk-chg mk-flat">${num(O.median_dom_lastyear)} days a year ago</span>` : ""],
+  ["Average days on market", has(O.avg_dom) ? num(O.avg_dom) + " days" : "—", has(O.avg_dom_lastyear) ? `<span class="mk-chg mk-flat">${num(O.avg_dom_lastyear)} days a year ago</span>` : ""],
   ["Sale price vs. list price", pct(O.sale_to_list_pct), `<span class="mk-chg mk-flat">Sale price as a share of the final list price</span>`],
   ["Single-family homes", money(O.sfr_median), has(O.sfr_sold) ? `<span class="mk-chg mk-flat">Median of ${num(O.sfr_sold)} sold</span>` : ""],
   ["Condos &amp; townhomes", money(O.condo_median), has(O.condo_sold) ? `<span class="mk-chg mk-flat">Median of ${num(O.condo_sold)} sold</span>` : ""],
@@ -46,9 +46,9 @@ const rows = D.neighborhoods.map((n) => `<tr><th scope="row">${esc(n.name)}</th>
 const priceAns = has(O.median_price)
   ? `In ${D.month}, the median sale price in Eastlake, Chula Vista was ${money(O.median_price)}${has(O.homes_sold) ? `, across ${num(O.homes_sold)} homes sold` : ""}. ${has(O.sfr_median) && has(O.condo_median) ? `Single-family homes had a median of ${money(O.sfr_median)}, and condos and townhomes a median of ${money(O.condo_median)}. ` : ""}Prices vary a lot by neighborhood, size and lot. See the neighborhood table on this page, or request a free home value for a specific home.`
   : `Prices vary a lot by neighborhood, home size, lot and views, from condos and townhomes to large single-family homes. This report shows the latest monthly median sale price for Eastlake and each neighborhood.`;
-const speedAns = has(O.median_dom)
-  ? `In ${D.month}, Eastlake homes that sold spent a median of ${num(O.median_dom)} days on the market${has(O.sale_to_list_pct) ? `, and sold for about ${pct(O.sale_to_list_pct)} of their list price` : ""}. Pricing, condition and presentation make a big difference for any one home.`
-  : `This report tracks the median days on market each month for Eastlake homes that sold. Pricing, condition and presentation make a big difference for any one home.`;
+const speedAns = has(O.avg_dom)
+  ? `In ${D.month}, Eastlake homes that sold spent an average of ${num(O.avg_dom)} days on the market${has(O.sale_to_list_pct) ? `, and sold for about ${pct(O.sale_to_list_pct)} of their list price` : ""}. Pricing, condition and presentation make a big difference for any one home.`
+  : `This report tracks the average days on market each month for Eastlake homes that sold. Pricing, condition and presentation make a big difference for any one home.`;
 const FAQ = [
   ["How much do homes cost in Eastlake, Chula Vista?", priceAns],
   ["How fast are homes selling in Eastlake?", speedAns],
@@ -117,7 +117,7 @@ ${has(D.note) ? `
     <h2>${esc(D.month)} Sales by Eastlake Neighborhood</h2>
     <div class="mk-table-wrap">
       <table class="mk-table">
-        <thead><tr><th scope="col">Neighborhood</th><th scope="col">Median sale price</th><th scope="col">Homes sold</th><th scope="col">Median days on market</th><th scope="col">Price range</th></tr></thead>
+        <thead><tr><th scope="col">Neighborhood</th><th scope="col">Median sale price</th><th scope="col">Homes sold</th><th scope="col">Average days on market</th><th scope="col">Price range</th></tr></thead>
         <tbody>
           ${rows}
         </tbody>
@@ -154,7 +154,7 @@ ${FAQ.map(([q, a]) => `    <details>\n      <summary>${esc(q)}</summary>\n      
     <div>
       <span class="eyebrow">About this report</span>
       <h2>Where the Numbers Come From</h2>
-      <p>${esc(D.source)} I review the numbers myself each month. Median means half of the homes sold for more and half for less, so one very large or very small sale doesn't throw it off.</p>
+      <p>${esc(D.source)} I review the numbers myself each month. Median means half of the homes sold for more and half for less, so one very large or very small sale doesn't throw it off. Days on market is the average for all homes sold that month.</p>
     </div>
     <div>
       <h3>Past reports</h3>
@@ -177,7 +177,7 @@ const band = `<!-- market-band:start -->
     <dl class="mkt-band-stats">
       <div><dt>Median sale price</dt><dd>${money(O.median_price)}</dd></div>
       <div><dt>Homes sold</dt><dd>${num(O.homes_sold)}</dd></div>
-      <div><dt>Median days on market</dt><dd>${has(O.median_dom) ? num(O.median_dom) : "—"}</dd></div>
+      <div><dt>Average days on market</dt><dd>${has(O.avg_dom) ? num(O.avg_dom) : "—"}</dd></div>
     </dl>
     <a class="btn btn-square" href="/eastlake-market-report">See the full report <span aria-hidden="true">→</span></a>
   </div>

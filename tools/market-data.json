@@ -8,8 +8,8 @@
     "median_price_yoy": 8.4,
     "homes_sold": 10,
     "homes_sold_yoy": -23.1,
-    "median_dom": 13,
-    "median_dom_lastyear": 19,
+    "avg_dom": 21,
+    "avg_dom_lastyear": 25,
     "sale_to_list_pct": 99.1,
     "active_listings": 35,
     "sfr_median": 887500,
@@ -22,7 +22,7 @@
       "name": "Eastlake Hills",
       "median_price": 885000,
       "sold": 3,
-      "dom": 0,
+      "dom": 2,
       "low": 835000,
       "high": 1190000
     },
@@ -30,7 +30,7 @@
       "name": "Eastlake Shores",
       "median_price": 499000,
       "sold": 3,
-      "dom": 41,
+      "dom": 51,
       "low": 439000,
       "high": 817500
     },
