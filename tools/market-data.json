@@ -4,24 +4,66 @@
   "reviewedLabel": "December 11, 2026",
   "source": "California Regional MLS (CRMLS) closed sales in Eastlake, Chula Vista, for the month shown. Includes single-family homes, condos and townhomes.",
   "overall": {
-    "median_price": null,
-    "median_price_yoy": null,
-    "homes_sold": null,
-    "homes_sold_yoy": null,
-    "median_dom": null,
-    "median_dom_lastyear": null,
-    "price_per_sqft": null,
-    "sale_to_list_pct": null,
-    "active_listings": null
+    "median_price": 867500,
+    "median_price_yoy": 8.4,
+    "homes_sold": 10,
+    "homes_sold_yoy": -23.1,
+    "median_dom": 13,
+    "median_dom_lastyear": 19,
+    "price_per_sqft": 514,
+    "sale_to_list_pct": 99.1,
+    "active_listings": 40
   },
   "neighborhoods": [
-    { "name": "Eastlake Hills", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "Eastlake Shores", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "Eastlake Greens", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "Eastlake Trails", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "Eastlake Trails North", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "The Woods", "median_price": null, "sold": null, "dom": null, "ppsf": null },
-    { "name": "Eastlake Vistas", "median_price": null, "sold": null, "dom": null, "ppsf": null }
+    {
+      "name": "Eastlake Hills",
+      "median_price": 885000,
+      "sold": 3,
+      "dom": 0,
+      "ppsf": 461
+    },
+    {
+      "name": "Eastlake Shores",
+      "median_price": 499000,
+      "sold": 3,
+      "dom": 41,
+      "ppsf": 645
+    },
+    {
+      "name": "Eastlake Greens",
+      "median_price": 1019500,
+      "sold": 4,
+      "dom": 13,
+      "ppsf": 529
+    },
+    {
+      "name": "Eastlake Trails",
+      "median_price": null,
+      "sold": 0,
+      "dom": null,
+      "ppsf": null
+    },
+    {
+      "name": "Eastlake Trails North",
+      "median_price": null,
+      "sold": 0,
+      "dom": null,
+      "ppsf": null
+    },
+    {
+      "name": "The Woods",
+      "median_price": null,
+      "sold": 0,
+      "dom": null,
+      "ppsf": null
+    },
+    {
+      "name": "Eastlake Vistas",
+      "median_price": null,
+      "sold": 0,
+      "dom": null,
+      "ppsf": null
+    }
   ],
   "note": null,
   "past": []
