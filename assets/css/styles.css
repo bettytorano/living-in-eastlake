@@ -1423,5 +1423,5 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .mk-quote { font-size: 1.1rem; }
 .mk-quote p { margin: 0 0 12px; }
 /* About: white blazer cutout (Dec 11, 2026) */
-@media (min-width: 861px) { #story .split { grid-template-columns: 380px 1fr; } #story .photo-frame.portrait { width: 380px; } }
-@media (max-width: 860px) { #story .photo-frame.portrait { max-width: 240px; } }
+@media (min-width: 861px) { #story .split { grid-template-columns: 320px 1fr; } #story .photo-frame.portrait { width: 320px; } }
+@media (max-width: 860px) { #story .photo-frame.portrait { max-width: 210px; } }
