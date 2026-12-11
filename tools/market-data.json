@@ -10,9 +10,12 @@
     "homes_sold_yoy": -23.1,
     "median_dom": 13,
     "median_dom_lastyear": 19,
-    "price_per_sqft": 514,
     "sale_to_list_pct": 99.1,
-    "active_listings": 35
+    "active_listings": 35,
+    "sfr_median": 887500,
+    "sfr_sold": 8,
+    "condo_median": 469000,
+    "condo_sold": 2
   },
   "neighborhoods": [
     {
@@ -20,49 +23,56 @@
       "median_price": 885000,
       "sold": 3,
       "dom": 0,
-      "ppsf": 461
+      "low": 835000,
+      "high": 1190000
     },
     {
       "name": "Eastlake Shores",
       "median_price": 499000,
       "sold": 3,
       "dom": 41,
-      "ppsf": 645
+      "low": 439000,
+      "high": 817500
     },
     {
       "name": "Eastlake Greens",
       "median_price": 1019500,
       "sold": 4,
       "dom": 13,
-      "ppsf": 529
+      "low": 850000,
+      "high": 1210000
     },
     {
       "name": "Eastlake Trails",
       "median_price": null,
       "sold": 0,
       "dom": null,
-      "ppsf": null
+      "low": null,
+      "high": null
     },
     {
       "name": "Eastlake Trails North",
       "median_price": null,
       "sold": 0,
       "dom": null,
-      "ppsf": null
+      "low": null,
+      "high": null
     },
     {
       "name": "The Woods",
       "median_price": null,
       "sold": 0,
       "dom": null,
-      "ppsf": null
+      "low": null,
+      "high": null
     },
     {
       "name": "Eastlake Vistas",
       "median_price": null,
       "sold": 0,
       "dom": null,
-      "ppsf": null
+      "low": null,
+      "high": null
     }
   ],
   "note": "November is Thanksgiving month, and the market usually slows down as families focus on the holidays. Eastlake was no exception, with 10 homes sold compared with 13 last November, but prices held up well: the median sale price was $867,500, about 8% higher than a year ago. Four of the 10 homes sold in a week or less, all at or near their original asking price, while the two condos that needed price reductions took six weeks or more to sell. If you are thinking about selling in early 2027, pricing it right from day one still makes the biggest difference.",

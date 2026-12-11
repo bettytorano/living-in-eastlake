@@ -22,27 +22,29 @@ const change = (v, unit = "%") => {
 };
 
 const O = D.overall;
-const missing = [O.median_price, O.homes_sold, O.median_dom, O.price_per_sqft].some((v) => !has(v));
+const missing = [O.median_price, O.homes_sold, O.median_dom].some((v) => !has(v));
 if (missing) console.warn("WARNING: overall numbers are empty. Preview only, do not publish.");
 
 const TITLE = `Eastlake Real Estate Market Report: ${D.month}`;
-const DESC = `${D.month} Eastlake, Chula Vista home sales: median sale price, homes sold, days on market and price per square foot, for all of Eastlake and each neighborhood.`;
+const DESC = `${D.month} Eastlake, Chula Vista home sales: median sale price, homes sold, days on market, and single-family vs. condo prices, for all of Eastlake and each neighborhood.`;
 const URL = "https://sellingeastlake.com/eastlake-market-report";
 
 const tiles = [
   ["Median sale price", money(O.median_price), change(O.median_price_yoy)],
   ["Homes sold", num(O.homes_sold), change(O.homes_sold_yoy)],
   ["Median days on market", has(O.median_dom) ? num(O.median_dom) + " days" : "—", has(O.median_dom_lastyear) ? `<span class="mk-chg mk-flat">${num(O.median_dom_lastyear)} days a year ago</span>` : ""],
-  ["Price per square foot", money(O.price_per_sqft), ""],
-  ["Sale price vs. list price", pct(O.sale_to_list_pct), ""],
-  ["Homes for sale now", num(O.active_listings), ""],
+  ["Sale price vs. list price", pct(O.sale_to_list_pct), `<span class="mk-chg mk-flat">Sale price as a share of the final list price</span>`],
+  ["Single-family homes", money(O.sfr_median), has(O.sfr_sold) ? `<span class="mk-chg mk-flat">Median of ${num(O.sfr_sold)} sold</span>` : ""],
+  ["Condos &amp; townhomes", money(O.condo_median), has(O.condo_sold) ? `<span class="mk-chg mk-flat">Median of ${num(O.condo_sold)} sold</span>` : ""],
 ];
-const tileHTML = tiles.map(([k, v, c]) => `<div class="mk-tile"><span class="mk-k">${esc(k)}</span><strong>${v}</strong>${c}</div>`).join("\n      ");
+const tileHTML = tiles.map(([k, v, c]) => `<div class="mk-tile"><span class="mk-k">${k}</span><strong>${v}</strong>${c}</div>`).join("\n      ");
 
-const rows = D.neighborhoods.map((n) => `<tr><th scope="row">${esc(n.name)}</th><td>${money(n.median_price)}</td><td>${num(n.sold)}</td><td>${has(n.dom) ? num(n.dom) : "—"}</td><td>${money(n.ppsf)}</td></tr>`).join("\n          ");
+const short = (v) => (v >= 1e6 ? "$" + (v / 1e6).toFixed(2).replace(/0$/, "") + "M" : "$" + Math.round(v / 1000) + "K");
+const range = (n) => (has(n.low) && has(n.high) ? (n.low === n.high ? short(n.low) : `${short(n.low)} – ${short(n.high)}`) : "—");
+const rows = D.neighborhoods.map((n) => `<tr><th scope="row">${esc(n.name)}</th><td>${money(n.median_price)}</td><td>${num(n.sold)}</td><td>${has(n.dom) ? num(n.dom) : "—"}</td><td>${range(n)}</td></tr>`).join("\n          ");
 
 const priceAns = has(O.median_price)
-  ? `In ${D.month}, the median sale price in Eastlake, Chula Vista was ${money(O.median_price)}${has(O.homes_sold) ? `, across ${num(O.homes_sold)} homes sold` : ""}. Prices vary a lot by neighborhood, size and lot, from condos and townhomes to large single-family homes. See the neighborhood table on this page, or request a free home value for a specific home.`
+  ? `In ${D.month}, the median sale price in Eastlake, Chula Vista was ${money(O.median_price)}${has(O.homes_sold) ? `, across ${num(O.homes_sold)} homes sold` : ""}. ${has(O.sfr_median) && has(O.condo_median) ? `Single-family homes had a median of ${money(O.sfr_median)}, and condos and townhomes a median of ${money(O.condo_median)}. ` : ""}Prices vary a lot by neighborhood, size and lot. See the neighborhood table on this page, or request a free home value for a specific home.`
   : `Prices vary a lot by neighborhood, home size, lot and views, from condos and townhomes to large single-family homes. This report shows the latest monthly median sale price for Eastlake and each neighborhood.`;
 const speedAns = has(O.median_dom)
   ? `In ${D.month}, Eastlake homes that sold spent a median of ${num(O.median_dom)} days on the market${has(O.sale_to_list_pct) ? `, and sold for about ${pct(O.sale_to_list_pct)} of their list price` : ""}. Pricing, condition and presentation make a big difference for any one home.`
@@ -93,7 +95,8 @@ const main = `
     <h2>All of Eastlake</h2>
     <div class="mk-tiles">
       ${tileHTML}
-    </div>
+    </div>${has(O.active_listings) ? `
+    <p class="mk-active"><strong>${num(O.active_listings)}</strong> Eastlake homes are for sale right now. <a href="https://bettytorano.com/neighborhood/158384753/eastlake" rel="noopener" target="_blank">See them →</a></p>` : ""}
   </div>
 </section>
 ${has(D.note) ? `
@@ -114,7 +117,7 @@ ${has(D.note) ? `
     <h2>${esc(D.month)} Sales by Eastlake Neighborhood</h2>
     <div class="mk-table-wrap">
       <table class="mk-table">
-        <thead><tr><th scope="col">Neighborhood</th><th scope="col">Median sale price</th><th scope="col">Homes sold</th><th scope="col">Median days on market</th><th scope="col">Price per sq ft</th></tr></thead>
+        <thead><tr><th scope="col">Neighborhood</th><th scope="col">Median sale price</th><th scope="col">Homes sold</th><th scope="col">Median days on market</th><th scope="col">Price range</th></tr></thead>
         <tbody>
           ${rows}
         </tbody>

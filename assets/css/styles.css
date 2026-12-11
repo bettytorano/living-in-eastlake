@@ -1411,3 +1411,5 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .mkt-link-dot { width: 8px; height: 8px; border-radius: 50%; background: #1f7a4d; flex: none; }
 @media (max-width: 1000px) { .mkt-band-inner { grid-template-columns: 1fr; gap: 18px; } .mkt-band .btn { justify-self: start; } }
 @media (max-width: 520px) { .mkt-band-stats { gap: 10px; } .mkt-band-stats dd { font-size: 1.35rem; } .mkt-band-stats dt { font-size: .62rem; letter-spacing: .06em; } }
+.mk-active { margin: 18px 0 0; font-size: 1rem; color: var(--ink); }
+.mk-active strong { font-family: var(--serif); font-size: 1.3rem; color: var(--brand-dark); }
