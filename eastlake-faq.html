@@ -1112,6 +1112,7 @@
   var groups=[].slice.call(document.querySelectorAll(".faq-group"));
   input.addEventListener("input", function(){
     var q=input.value.trim().toLowerCase(), hits=0;
+    [].slice.call(document.querySelectorAll(".faq-browse, .faq-cards")).forEach(function(el){ el.hidden=!!q; });
     groups.forEach(function(g){
       var shown=0;
       [].slice.call(g.querySelectorAll("details")).forEach(function(d){
