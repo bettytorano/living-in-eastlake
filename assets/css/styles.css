@@ -1420,3 +1420,5 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 #bettys-take .mk-take > div { padding-bottom: 72px; align-self: center; }
 @media (max-width: 900px) { #bettys-take .mk-take { grid-template-columns: 280px 1fr; gap: 28px; } #bettys-take .mk-take > div { padding-bottom: 56px; } }
 @media (max-width: 520px) { #bettys-take .mk-take { grid-template-columns: 1fr; } #bettys-take .mk-take-photo { order: 2; max-width: 300px; margin: 0 auto; } #bettys-take .mk-take > div { padding-bottom: 0; } }
+.mk-quote { font-size: 1.1rem; }
+.mk-quote p { margin: 0 0 12px; }

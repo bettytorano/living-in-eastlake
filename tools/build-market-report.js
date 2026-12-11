@@ -106,7 +106,7 @@ ${has(D.note) ? `
     <div>
       <span class="eyebrow">Betty's take</span>
       <h2>What This Means Right Now</h2>
-      <blockquote class="mk-quote">${esc(D.note)}<cite>Betty Torano</cite></blockquote>
+      <blockquote class="mk-quote">${D.note.split(/\n\s*\n/).map((p) => `<p>${esc(p.trim())}</p>`).join("")}<cite>Betty Torano</cite></blockquote>
     </div>
   </div>
 </section>` : ""}
