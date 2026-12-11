@@ -1,0 +1,28 @@
+{
+  "month": "November 2026",
+  "reviewed": "2026-12-11",
+  "reviewedLabel": "December 11, 2026",
+  "source": "San Diego MLS (SDMLS) closed sales in Eastlake, Chula Vista, for the month shown. Includes single-family homes, condos and townhomes.",
+  "overall": {
+    "median_price": null,
+    "median_price_yoy": null,
+    "homes_sold": null,
+    "homes_sold_yoy": null,
+    "median_dom": null,
+    "median_dom_lastyear": null,
+    "price_per_sqft": null,
+    "sale_to_list_pct": null,
+    "active_listings": null
+  },
+  "neighborhoods": [
+    { "name": "Eastlake Hills", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "Eastlake Shores", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "Eastlake Greens", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "Eastlake Trails", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "Eastlake Trails North", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "The Woods", "median_price": null, "sold": null, "dom": null, "ppsf": null },
+    { "name": "Eastlake Vistas", "median_price": null, "sold": null, "dom": null, "ppsf": null }
+  ],
+  "note": null,
+  "past": []
+}
