@@ -1365,3 +1365,4 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .faq-banner-betty { height: 94%; bottom: 0; }
 @media (max-width: 900px) { .faq-cards { grid-template-columns: repeat(2, 1fr); } .faq-banner-betty { height: 92%; } }
 @media (max-width: 560px) { .faq-cards { grid-template-columns: 1fr; } .faq-card { flex-direction: row; } .faq-card img { width: 112px; aspect-ratio: auto; height: auto; min-height: 100%; } .faq-card-body { padding: 12px 14px; } .faq-card-body strong { font-size: 1.12rem; } .faq-card-body span { font-size: .85rem; } }
+.faq-cards[hidden], .faq-browse[hidden], .faq-group[hidden], .faq-group details[hidden] { display: none; }
