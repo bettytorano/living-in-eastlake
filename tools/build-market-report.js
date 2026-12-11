@@ -102,7 +102,7 @@ const main = `
 ${has(D.note) ? `
 <section class="section alt" id="bettys-take">
   <div class="wrap mk-take">
-    <picture class="mk-take-photo"><source srcset="/assets/img/betty-torano-about-2.webp" type="image/webp"><img src="/assets/img/betty-torano-about-2.png" alt="Betty Torano" width="600" height="652" loading="lazy"></picture>
+    <picture class="mk-take-photo"><source srcset="/assets/img/betty-torano-blazer.webp" type="image/webp"><img src="/assets/img/betty-torano-blazer.png" alt="Betty Torano" width="640" height="1350" loading="lazy"></picture>
     <div>
       <span class="eyebrow">Betty's take</span>
       <h2>What This Means Right Now</h2>
