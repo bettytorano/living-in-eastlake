@@ -1427,3 +1427,11 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 @media (max-width: 860px) { #story .photo-frame.portrait { max-width: 210px; } }
 .rv-src a.rv-link { text-decoration: underline; text-underline-offset: 3px; }
 .rv-src a.rv-link:hover { color: #fff; }
+/* Eastlake vs. Otay Ranch comparison (Dec 11, 2026) */
+.wrap.narrow { max-width: 860px; }
+.cmp-table th, .cmp-table td { text-align: left; vertical-align: top; line-height: 1.5; }
+.cmp-table thead th:not(:first-child) { font-size: .8rem; }
+.cmp-table tbody th { width: 20%; }
+.cmp-table td { width: 40%; }
+#which-fits .card ul { margin: 10px 0 14px; padding-left: 20px; }
+#which-fits .card li { margin: 6px 0; }
