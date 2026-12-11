@@ -1366,3 +1366,5 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 @media (max-width: 900px) { .faq-cards { grid-template-columns: repeat(2, 1fr); } .faq-banner-betty { height: 92%; } }
 @media (max-width: 560px) { .faq-cards { grid-template-columns: 1fr; } .faq-card { flex-direction: row; } .faq-card img { width: 112px; aspect-ratio: auto; height: auto; min-height: 100%; } .faq-card-body { padding: 12px 14px; } .faq-card-body strong { font-size: 1.12rem; } .faq-card-body span { font-size: .85rem; } }
 .faq-cards[hidden], .faq-browse[hidden], .faq-group[hidden], .faq-group details[hidden] { display: none; }
+.faq-hero::after { background: linear-gradient(180deg, rgba(10,25,50,0) 0%, rgba(10,25,50,0) 40%, rgba(10,25,50,.55) 72%, rgba(10,25,50,.78) 100%); }
+.faq-hero h1, .faq-hero .lead, .faq-hero .reviewed { text-shadow: 0 2px 14px rgba(0,0,0,.45); }
