@@ -1482,3 +1482,11 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .ce-total { background: var(--navy); border-color: var(--navy); }
 .ce-total b, .ce-total small { color: #fff; }
 .ce-op { align-self: center; font-size: 1.5rem; font-weight: 700; color: var(--gold); }
+#vs-map { height: 520px; border-radius: var(--radius); box-shadow: var(--shadow); z-index: 0; }
+@media (max-width: 640px) { #vs-map { height: 440px; } }
+.leaflet-tooltip.vs-tip { background: rgba(255,255,255,.94); font-weight: 700; font-size: .74rem; padding: 2px 7px; box-shadow: 0 2px 6px rgba(0,0,0,.15); }
+.leaflet-tooltip.vs-tip-el { border: 1px solid #3670bd; color: #2a5a99; }
+.leaflet-tooltip.vs-tip-or { border: 1px solid #c9973f; color: #7a5a1f; }
+.leaflet-tooltip-right.vs-tip-el::before { border-right-color: #3670bd; }
+.leaflet-tooltip-right.vs-tip-or::before { border-right-color: #c9973f; }
+.vs-map-note { font-size: .85rem; color: var(--muted); margin-top: 10px; }

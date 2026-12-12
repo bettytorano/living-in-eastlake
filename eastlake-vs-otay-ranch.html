@@ -19,6 +19,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet"></noscript>
   <link rel="stylesheet" href="/assets/css/styles.css?v=151">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" media="print" onload="this.media='all'">
   <!-- Meta Pixel (dataset "Betty Torano Homes") and Google Analytics 4 (property "SellingEastlake.com").
        Both start recording right away; their scripts download after the page is up (first scroll/tap or 3.5 s after load). -->
   <script>
@@ -381,7 +382,18 @@
   </div>
 </section>
 
-<section class="section" id="side-by-side">
+<section class="section" id="map">
+  <div class="wrap">
+    <span class="eyebrow">On the map</span>
+    <h2>Where Eastlake and Otay Ranch Are</h2>
+    <p>Eastlake sits to the north and east, around the lake and the golf course. Otay Ranch spreads to the south and west, from Heritage to Millenia and Otay Ranch Town Center.</p>
+    <div class="vs-legend"><span class="lg-el">Eastlake</span><span class="lg-or">Otay Ranch</span></div>
+    <div id="vs-map" role="region" aria-label="Map of Eastlake and Otay Ranch landmarks in Chula Vista"></div>
+    <p class="vs-map-note">Pins show approximate locations of a few landmarks, not community boundaries.</p>
+  </div>
+</section>
+
+<section class="section alt" id="side-by-side">
   <div class="wrap">
     <span class="eyebrow">Side by side</span>
     <h2>Eastlake and Otay Ranch at a Glance</h2>
@@ -406,7 +418,7 @@
   </div>
 </section>
 
-<section class="section alt" id="which-fits">
+<section class="section" id="which-fits">
   <div class="wrap">
     <span class="eyebrow">Which one fits?</span>
     <h2>How to Choose Between Them</h2>
@@ -598,5 +610,7 @@
   <a class="value" href="/home-value">Home Value</a>
 </div>
 <script src="/assets/js/main.js?v=16" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="/assets/js/vs-map.js"></script>
 </body>
 </html>
