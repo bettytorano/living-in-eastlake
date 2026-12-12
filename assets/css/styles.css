@@ -1453,17 +1453,17 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .vs-legend span::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 8px; vertical-align: -2px; }
 .lg-el::before { background: #3670bd; }
 .lg-or::before { background: var(--gold); }
-.vs-timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); position: relative; }
-.vs-timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 52px; height: 4px; background: linear-gradient(90deg, #3670bd 0 28%, var(--gold) 28% 86%, var(--navy) 86%); border-radius: 2px; }
+.vs-timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(9, 1fr); position: relative; }
+.vs-timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 52px; height: 4px; background: linear-gradient(90deg, #3670bd 0 44%, var(--gold) 44% 89%, var(--navy) 89%); border-radius: 2px; }
 .vs-timeline li { position: relative; padding: 0 8px; text-align: center; }
-.t-year { display: block; font-family: var(--serif); font-size: 1.45rem; font-weight: 700; color: var(--navy); height: 40px; }
+.t-year { display: block; font-family: var(--serif); font-size: 1.25rem; white-space: nowrap; font-weight: 700; color: var(--navy); height: 40px; }
 .vs-timeline li::before { content: ""; display: block; width: 22px; height: 22px; margin: 4px auto 14px; border-radius: 50%; background: #fff; border: 5px solid var(--gold); position: relative; z-index: 1; }
 .vs-timeline li.t-el::before { border-color: #3670bd; }
 .vs-timeline li.t-both::before { border-color: var(--navy); background: var(--gold); }
 .t-text { display: block; font-size: .9rem; line-height: 1.45; color: var(--ink); }
 @media (max-width: 860px) {
   .vs-timeline { grid-template-columns: 1fr; padding-left: 6px; }
-  .vs-timeline::before { left: 16px; right: auto; top: 6px; bottom: 6px; width: 4px; height: auto; background: linear-gradient(180deg, #3670bd 0 28%, var(--gold) 28% 86%, var(--navy) 86%); }
+  .vs-timeline::before { left: 16px; right: auto; top: 6px; bottom: 6px; width: 4px; height: auto; background: linear-gradient(180deg, #3670bd 0 44%, var(--gold) 44% 89%, var(--navy) 89%); }
   .vs-timeline li { text-align: left; padding: 0 0 22px 44px; }
   .vs-timeline li::before { position: absolute; left: 0; top: 4px; margin: 0; }
   .t-year { height: auto; font-size: 1.2rem; }
