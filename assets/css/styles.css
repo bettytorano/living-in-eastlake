@@ -1435,3 +1435,50 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .cmp-table td { width: 40%; }
 #which-fits .card ul { margin: 10px 0 14px; padding-left: 20px; }
 #which-fits .card li { margin: 6px 0; }
+/* Eastlake vs. Otay Ranch graphics */
+.vs-pair { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 36px; }
+.vs-photo { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 4 / 3; }
+.vs-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.vs-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 20px 16px; color: #fff; background: linear-gradient(transparent, rgba(10, 25, 40, .82)); }
+.vs-label { display: block; font-family: var(--serif); font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
+.vs-sub { display: block; font-size: .9rem; opacity: .9; }
+.vs-el { border-bottom: 5px solid #3670bd; }
+.vs-or { border-bottom: 5px solid var(--gold); }
+.vs-badge { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); z-index: 2; width: 64px; height: 64px; border-radius: 50%; background: var(--navy); color: #fff; border: 4px solid #fff; display: flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 1.3rem; font-style: italic; box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+.photo-credit { font-size: .75rem; color: var(--muted); margin: 10px 0 0; text-align: right; }
+.photo-credit a { color: inherit; }
+@media (max-width: 640px) { .vs-pair { grid-template-columns: 1fr; gap: 14px; } .vs-badge { width: 52px; height: 52px; font-size: 1.1rem; } }
+
+.vs-legend { display: flex; gap: 22px; margin: 4px 0 28px; font-size: .9rem; font-weight: 600; }
+.vs-legend span::before { content: ""; display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 8px; vertical-align: -2px; }
+.lg-el::before { background: #3670bd; }
+.lg-or::before { background: var(--gold); }
+.vs-timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, 1fr); position: relative; }
+.vs-timeline::before { content: ""; position: absolute; left: 0; right: 0; top: 52px; height: 4px; background: linear-gradient(90deg, #3670bd 0 28%, var(--gold) 28% 86%, var(--navy) 86%); border-radius: 2px; }
+.vs-timeline li { position: relative; padding: 0 8px; text-align: center; }
+.t-year { display: block; font-family: var(--serif); font-size: 1.45rem; font-weight: 700; color: var(--navy); height: 40px; }
+.vs-timeline li::before { content: ""; display: block; width: 22px; height: 22px; margin: 4px auto 14px; border-radius: 50%; background: #fff; border: 5px solid var(--gold); position: relative; z-index: 1; }
+.vs-timeline li.t-el::before { border-color: #3670bd; }
+.vs-timeline li.t-both::before { border-color: var(--navy); background: var(--gold); }
+.t-text { display: block; font-size: .9rem; line-height: 1.45; color: var(--ink); }
+@media (max-width: 860px) {
+  .vs-timeline { grid-template-columns: 1fr; padding-left: 6px; }
+  .vs-timeline::before { left: 16px; right: auto; top: 6px; bottom: 6px; width: 4px; height: auto; background: linear-gradient(180deg, #3670bd 0 28%, var(--gold) 28% 86%, var(--navy) 86%); }
+  .vs-timeline li { text-align: left; padding: 0 0 22px 44px; }
+  .vs-timeline li::before { position: absolute; left: 0; top: 4px; margin: 0; }
+  .t-year { height: auto; font-size: 1.2rem; }
+}
+
+.cmp-ic { width: 22px; height: 22px; vertical-align: -5px; margin-right: 8px; color: var(--gold); flex: none; }
+
+.vs-card { overflow: hidden; }
+.vs-card-img { display: block; width: calc(100% + 52px); max-width: none; margin: -26px -26px 20px; aspect-ratio: 16 / 9; object-fit: cover; }
+
+.cost-eq { display: flex; flex-wrap: wrap; align-items: stretch; justify-content: center; gap: 8px; margin: 26px 0; }
+.ce-item { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; text-align: center; min-width: 108px; box-shadow: var(--shadow); }
+.ce-item b { display: block; color: var(--navy); font-size: .95rem; }
+.ce-item small { display: block; color: var(--muted); font-size: .75rem; margin-top: 2px; }
+.ce-hl { border: 2px solid var(--gold); }
+.ce-total { background: var(--navy); border-color: var(--navy); }
+.ce-total b, .ce-total small { color: #fff; }
+.ce-op { align-self: center; font-size: 1.5rem; font-weight: 700; color: var(--gold); }
