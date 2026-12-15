@@ -1490,3 +1490,14 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .leaflet-tooltip-right.vs-tip-el::before { border-right-color: #3670bd; }
 .leaflet-tooltip-right.vs-tip-or::before { border-right-color: #c9973f; }
 .vs-map-note { font-size: .85rem; color: var(--muted); margin-top: 10px; }
+/* Eastlake vs. Otay Ranch: look-around gallery */
+.lk-head { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; margin: 28px 0 14px; }
+.lk-head::before { content: ""; width: 14px; height: 14px; border-radius: 50%; }
+.lk-el::before { background: #3670bd; }
+.lk-or::before { background: var(--gold); }
+.lk-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.lk-item { margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: #fff; }
+.lk-item img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.lk-item figcaption { padding: 10px 14px; font-size: .9rem; font-weight: 600; color: var(--navy); }
+@media (max-width: 760px) { .lk-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 480px) { .lk-grid { grid-template-columns: 1fr; } }
