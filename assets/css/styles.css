@@ -1439,7 +1439,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .vs-pair { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 36px; }
 .vs-photo { position: relative; margin: 0; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 4 / 3; }
 .vs-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-.vs-photo figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 40px 20px 16px; color: #fff; background: linear-gradient(transparent, rgba(10, 25, 40, .82)); }
+.vs-photo figcaption { position: absolute; left: 0; right: 0; top: 0; padding: 16px 20px 44px; color: #fff; background: linear-gradient(rgba(10, 25, 40, .78), transparent); }
 .vs-label { display: block; font-family: var(--serif); font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
 .vs-sub { display: block; font-size: .9rem; opacity: .9; }
 .vs-el { border-bottom: 5px solid #3670bd; }
