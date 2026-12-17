@@ -715,10 +715,8 @@ short: "Eastlake fire hazard zones: why it's house by house",
 desc: "Two Eastlake homes across the street can have different fire hazard designations. What I found, what Zone Zero means and what to check before you sell.",
 date: "2026-12-17", img: "eastlake-hillside-homes-aerial.jpg", tag: "Eastlake Guide",
 body: `<figure class="post-video" style="margin:0 auto 28px;max-width:360px">
-<video controls playsinline preload="none" poster="/assets/img/eastlake-fire-hazard-video-poster.jpg" width="720" height="1280" style="display:block;width:100%;height:auto;border-radius:12px;background:#0b1a2b">
-<source src="/assets/video/eastlake-fire-hazard-zones.mp4" type="video/mp4">
-</video>
-<figcaption style="text-align:center;font-size:.9rem;margin-top:8px">Watch: Eastlake fire hazard map updates (3 min)</figcaption>
+<div style="position:relative;aspect-ratio:9/16;border-radius:12px;overflow:hidden;background:#0b1a2b"><iframe src="https://www.youtube-nocookie.com/embed/AYR5GdajMks" title="Eastlake fire hazard map updates" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute;inset:0;width:100%;height:100%;border:0"></iframe></div>
+<figcaption style="text-align:center;font-size:.9rem;margin-top:8px">Watch: Eastlake fire hazard map updates, or <a href="https://www.youtube.com/shorts/AYR5GdajMks" rel="noopener">see it on YouTube</a></figcaption>
 </figure>
 <p>Did you know that two homes directly across the street from each other in Eastlake can have completely different fire hazard designations? As an Eastlake resident since 1987 and a local REALTOR®, I've been researching the updated fire hazard maps and what they mean for homeowners here. Watch the video above, or read the highlights below.</p>
 
