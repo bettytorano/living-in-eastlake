@@ -11,7 +11,11 @@ var VS_PLACES = [
   { n: "Otay Ranch High School", c: "or", lat: 32.6205, lng: -116.9906 },
   { n: "Olympian High School", c: "or", lat: 32.6090, lng: -116.9731 },
   { n: "Heritage (Village 1)", c: "or", lat: 32.6238, lng: -116.9972 },
-  { n: "Escaya", c: "or", lat: 32.5979, lng: -116.9986 }
+  { n: "Escaya", c: "or", lat: 32.5979, lng: -116.9986 },
+  { n: "C\u00f4ta Vera", c: "or", lat: 32.6042, lng: -116.9793 },
+  { n: "Montecito", c: "or", lat: 32.6132, lng: -116.9934 },
+  { n: "Lomas Verdes", c: "or", lat: 32.6316, lng: -116.9839 },
+  { n: "Treviana", c: "or", lat: 32.6260, lng: -116.9749 }
 ];
 document.addEventListener("DOMContentLoaded", function () {
   var el = document.getElementById("vs-map");
