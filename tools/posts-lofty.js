@@ -135,7 +135,7 @@ body: `<p>The Woods is part of the Eastlake III association, with hillside stree
 <p>Some homes, particularly condos, townhomes and gated communities, also belong to a smaller sub-association with its own dues, so be sure to add the two together when comparing homes. See my <a href="/blog/eastlake-hoas-and-amenities">complete guide to the Eastlake HOAs and amenities</a>.</p>
 
 <h2>Hillside Living</h2>
-<p>Streets in The Woods climb into Eastlake's eastern hills, so many homes look out toward the mountains and the Otay Lakes. The Centennial Trail runs through The Woods, right along the custom homes in The Gates, overlooking the Otay Lakes.</p>
+<p>Streets in The Woods climb into Eastlake's eastern hills, so many homes look out toward the mountains and the Otay Lakes. The Centennial Trail runs along the edge of The Woods, right past the custom homes in The Gates, overlooking the Otay Lakes.</p>
 
 <h2>Homes and Architecture</h2>
 <p>The Woods is widely regarded as Eastlake's premier address. Every residence is detached, and most are generously sized homes on larger lots, offering a sense of space and privacy that's rare in a master-planned community. Within the neighborhood lies <strong>The Gates</strong>, a gated enclave of custom homes, many framed by sweeping views of the Otay Lakes.</p>
@@ -183,7 +183,7 @@ body: `<p>Perched along Eastlake's eastern hills near Mountain Hawk Park and the
 <p>Some homes, particularly condos, townhomes and gated communities, also belong to a smaller sub-association with its own dues, so be sure to add the two together when comparing homes. See my <a href="/blog/eastlake-hoas-and-amenities">complete guide to the Eastlake HOAs and amenities</a>.</p>
 
 <h2>Views and the Outdoors</h2>
-<p>Mountain Hawk Park and the Otay Lakes are practically next door, the Centennial Trail runs right through the neighborhood, and the surrounding hills give many homes wide, open views. The Vistas is also home to the Eastlake Little League Juniors Field on Olympic Vista Road, where the league's Juniors and Challenger divisions play.</p>
+<p>Mountain Hawk Park and the Otay Lakes are practically next door, the Centennial Trail runs along the eastern edge of the neighborhood, and the surrounding hills give many homes wide, open views. The Vistas is also home to the Eastlake Little League Juniors Field on Olympic Vista Road, where the league's Juniors and Challenger divisions play.</p>
 
 <h2>Homes and Architecture</h2>
 <p>Eastlake Vistas offers one of the broadest selections of homes in Eastlake, from a condominium complex and a townhome complex to detached single-family homes. Many of the detached homes are larger in scale, and a small collection of gated homes offers added privacy, with some residences enjoying views of the Otay Lakes.</p>
