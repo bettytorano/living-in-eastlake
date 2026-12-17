@@ -30,12 +30,18 @@ document.addEventListener("DOMContentLoaded", function () {
     maxZoom: 19, detectRetina: true,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
   }).addTo(map);
+  var wide = el.clientWidth >= 700;
   var pts = [];
   VS_PLACES.forEach(function (p) {
-    L.circleMarker([p.lat, p.lng], {
+    var m = L.circleMarker([p.lat, p.lng], {
       radius: 8, weight: 3, color: "#fff", fillOpacity: 1,
       fillColor: p.c === "el" ? "#3670bd" : "#c9973f"
-    }).addTo(map).bindTooltip(p.n, { permanent: true, direction: p.d || "right", offset: { left: [-8, 0], top: [0, -8], bottom: [0, 8] }[p.d] || [8, 0], className: "vs-tip vs-tip-" + p.c });
+    }).addTo(map);
+    if (wide) {
+      m.bindTooltip(p.n, { permanent: true, direction: p.d || "right", offset: { left: [-8, 0], top: [0, -8], bottom: [0, 8] }[p.d] || [8, 0], className: "vs-tip vs-tip-" + p.c });
+    } else {
+      m.bindPopup(p.n, { closeButton: false, offset: [0, -4] });
+    }
     pts.push([p.lat, p.lng]);
   });
   map.fitBounds(pts, { padding: [24, 24] });
