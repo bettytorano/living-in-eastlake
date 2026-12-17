@@ -5,6 +5,12 @@ var VS_PLACES = [
   { n: "Eastlake High School", c: "el", lat: 32.6444, lng: -116.9663 },
   { n: "Enagic Golf Club", c: "el", lat: 32.6420, lng: -116.9595 },
   { n: "The Woods", c: "el", lat: 32.6556, lng: -116.9450 },
+  { n: "Eastlake Greens", c: "el", lat: 32.6345, lng: -116.9579 },
+  { n: "Eastlake Trails", c: "el", lat: 32.6445, lng: -116.9498 },
+  { n: "Eastlake Trails North", c: "el", lat: 32.6500, lng: -116.9512 },
+  { n: "Eastlake Vistas", c: "el", lat: 32.6392, lng: -116.9425 },
+  { n: "Eastlake Middle School", c: "el", lat: 32.6544, lng: -116.9480 },
+  { n: "Chula Vista Elite Athlete Training Center", c: "el", lat: 32.6303, lng: -116.9372 },
   { n: "Otay Ranch Town Center", c: "or", lat: 32.6240, lng: -116.9675 },
   { n: "Millenia", c: "or", lat: 32.6176, lng: -116.9640 },
   { n: "Windingwalk", c: "or", lat: 32.6265, lng: -116.9531 },
@@ -29,7 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
     L.circleMarker([p.lat, p.lng], {
       radius: 8, weight: 3, color: "#fff", fillOpacity: 1,
       fillColor: p.c === "el" ? "#3670bd" : "#c9973f"
-    }).addTo(map).bindTooltip(p.n, { permanent: true, direction: "right", offset: [8, 0], className: "vs-tip vs-tip-" + p.c });
+    }).addTo(map).bindTooltip(p.n, { permanent: true, direction: p.d || "right", offset: p.d === "left" ? [-8, 0] : [8, 0], className: "vs-tip vs-tip-" + p.c });
     pts.push([p.lat, p.lng]);
   });
   map.fitBounds(pts, { padding: [24, 24] });
