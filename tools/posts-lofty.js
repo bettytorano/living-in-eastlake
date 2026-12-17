@@ -138,7 +138,7 @@ body: `<p>The Woods is part of the Eastlake III association, with hillside stree
 <p>Streets in The Woods climb into Eastlake's eastern hills, so many homes look out toward the mountains and the Otay Lakes.</p>
 
 <h2>Homes and Architecture</h2>
-<p>The Woods is widely regarded as Eastlake's premier address. Every residence is detached, and most are generously sized homes on larger lots, offering a sense of space and privacy that's rare in a master-planned community. Within the neighborhood lies <strong>The Gates</strong>, an exclusive gated enclave of custom homes, many framed by sweeping views of the Otay Lakes.</p>
+<p>The Woods is widely regarded as Eastlake's premier address. Every residence is detached, and most are generously sized homes on larger lots, offering a sense of space and privacy that's rare in a master-planned community. Within the neighborhood lies <strong>The Gates</strong>, a gated enclave of custom homes, many framed by sweeping views of the Otay Lakes.</p>
 <p>Several smaller collections of homes throughout The Woods enjoy their own private gated entries as well. Gated communities typically include a sub-association with separate dues, so be sure to factor those in alongside the Eastlake III dues when comparing homes.</p>
 
 <h2>A Note on Property Taxes</h2>
@@ -707,5 +707,53 @@ body: `<p>If you're wondering whether now is a good time to sell your home in Ch
 <p>Some are. My recent Rolling Hills Ranch listing received multiple offers and closed above list price, but not every seller should expect that. Pricing, condition, marketing, competition and buyer demand all matter.</p>
 <h3>How do I know what my Chula Vista home is worth?</h3>
 <p>Look at recent comparable sales, competing listings, your home's condition, upgrades, lot and location. Online estimates are a starting point, but they don't always capture those differences. <a href="/home-value">Request a free home value</a> and I'll prepare one personally.</p>`
+},
+{
+slug: "eastlake-fire-hazard-zones",
+title: "Eastlake Fire Hazard Zones: Why It's House by House",
+short: "Eastlake fire hazard zones: why it's house by house",
+desc: "Two Eastlake homes across the street can have different fire hazard designations. What I found, what Zone Zero means and what to check before you sell.",
+date: "2026-12-17", img: "eastlake-hillside-homes-aerial.jpg", tag: "Eastlake Guide",
+body: `<figure class="post-video" style="margin:0 auto 28px;max-width:360px">
+<video controls playsinline preload="none" poster="/assets/img/eastlake-fire-hazard-video-poster.jpg" width="720" height="1280" style="display:block;width:100%;height:auto;border-radius:12px;background:#0b1a2b">
+<source src="/assets/video/eastlake-fire-hazard-zones.mp4" type="video/mp4">
+</video>
+<figcaption style="text-align:center;font-size:.9rem;margin-top:8px">Watch: Eastlake fire hazard map updates (3 min)</figcaption>
+</figure>
+<p>Did you know that two homes directly across the street from each other in Eastlake can have completely different fire hazard designations? As an Eastlake resident since 1987 and a local REALTOR®, I've been researching the updated fire hazard maps and what they mean for homeowners here. Watch the video above, or read the highlights below.</p>
+
+<h2>Two Maps to Check: California's and Chula Vista's</h2>
+<p>In 2025, California updated its fire hazard severity zone maps, which identify three levels: <strong>moderate, high and very high</strong>.</p>
+<p>The City of Chula Vista also has its own local classification, called a <strong>Special Designated Vegetation Management Area</strong>. A home can fall under the state's map, the city's, both or neither.</p>
+
+<h2>What I Found in Eastlake: It's House by House</h2>
+<p>While researching individual property profiles in Eastlake, I came across some interesting findings:</p>
+<ul>
+<li>A home in <strong>Eastlake Hills</strong> is not classified by the state as a very high fire hazard severity zone, but it falls within Chula Vista's special designated area.</li>
+<li>The home <strong>directly across the street</strong> has neither a state fire hazard designation nor a special designation from the city.</li>
+<li>A home I researched in <strong>The Woods</strong> is classified as very high.</li>
+<li>Another property shows <strong>conflicting designations</strong> that need further clarification.</li>
+</ul>
+<p>So it's not just neighborhood by neighborhood, or even street by street. It's literally house by house. That's why it's important to understand both your property's state designation and Chula Vista's local requirements.</p>
+
+<h2>What Is Zone Zero?</h2>
+<p>Zone Zero is the first five feet around your entire home: the front, the back and both sides. The goal is to keep flying embers from starting a fire right next to your house. Some recommended changes include:</p>
+<ul>
+<li>Replacing wood mulch with rocks or gravel</li>
+<li>Moving firewood away from your home</li>
+<li>Trimming vegetation</li>
+<li>Replacing certain sections of wooden fencing near your house</li>
+</ul>
+<p>That doesn't necessarily mean replacing your entire fence or removing all your plants.</p>
+
+<h2>Where the Rules Stand Today</h2>
+<p>As of December 2026, California's detailed Zone Zero regulations are still undergoing final review, and the proposed rules give existing homeowners time to make changes. Chula Vista already has vegetation management requirements, and its local rules and deadlines may differ from those in the City of San Diego.</p>
+
+<h2>Selling Your Home? Fire Disclosures May Apply</h2>
+<p>If you're planning to sell, California's AB 38 may require additional fire-related disclosures, inspections and paperwork, depending on your property's designation. It's one more reason to know your designation before you list. My <a href="/sellers-guide">Seller's Guide</a> walks through the rest of the process.</p>
+
+<h2>Find Out What Applies to Your Home First</h2>
+<p>Before spending money on changes, find out what actually applies to your home. If you live in Eastlake or anywhere in Chula Vista and want to know your home's fire hazard designation, <a href="/contact">send me a message</a> or call <a href="tel:+16198516028">619-851-6028</a>. I'd be happy to look up your property profile and help you understand what it means for you as a homeowner.</p>
+<p><em>This post is general information, not legal advice. Fire hazard maps and rules can change, so confirm the current requirements for your address with CAL FIRE and the City of Chula Vista.</em></p>`
 }
 ];

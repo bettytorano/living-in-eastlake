@@ -35,6 +35,7 @@ const SEO_TITLES = {
   "is-now-a-good-time-to-sell-chula-vista": "Is Now a Good Time to Sell in Chula Vista, CA?",
   "eastlake-neighborhoods-no-mello-roos": "Eastlake Neighborhoods With No Mello-Roos",
   "ultimate-guide-living-in-eastlake": "The Ultimate Guide to Living in Eastlake, CA",
+  "eastlake-fire-hazard-zones": "Eastlake Fire Hazard Zones: Why It's House by House",
 };
 const ANSWERS = require("./post-answers");
 const tpl = read("about.html");
