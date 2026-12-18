@@ -6,6 +6,7 @@ const fs = require("fs");
 const path = require("path");
 
 const SITE = "https://sellingeastlake.com";
+const TOUR_VIDEO = require("./tour-video"); // Eastlake Full Tour (YouTube)
 const REVIEWED = "2026-10-08"; // bump when pages are reviewed
 const ROOT = path.join(__dirname, "..");
 
@@ -130,8 +131,8 @@ const FAQ = {
 
 // Per-page schema details
 const PAGES = {
-  "index.html":            { url: "/",                  type: "WebPage",        crumbs: [] },
-  "neighborhoods.html":    { url: "/neighborhoods",     type: "CollectionPage", crumbs: [["Neighborhoods", "/neighborhoods"]], places: true },
+  "index.html":            { url: "/",                  type: "WebPage",        crumbs: [], video: true },
+  "neighborhoods.html":    { url: "/neighborhoods",     type: "CollectionPage", crumbs: [["Neighborhoods", "/neighborhoods"]], places: true, video: true },
   "buyers-guide.html":     { url: "/buyers-guide",      type: "WebPage",        crumbs: [["Buyer's Guide", "/buyers-guide"]] },
   "relocation-guide.html": { url: "/relocation-guide", type: "Article",       crumbs: [["Buyer's Guide", "/buyers-guide"], ["Relocation Guide", "/relocation-guide"]], published: "2026-11-07" },
   "sellers-guide.html":    { url: "/sellers-guide",     type: "WebPage",        crumbs: [["Seller's Guide", "/sellers-guide"]] },
@@ -223,6 +224,8 @@ for (const [file, cfg] of Object.entries(PAGES)) {
       }))
     };
   }
+
+  if (cfg.video) graph.push(TOUR_VIDEO);
 
   const faqs = FAQ[file];
   if (faqs) {
