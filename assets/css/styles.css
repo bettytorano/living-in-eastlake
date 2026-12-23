@@ -1513,3 +1513,16 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .mkt-band-stats div { border-left-color: #f0d48a; }
 @media (max-width: 520px) { .mkt-band-stats dt { font-size: .7rem; } .cred-grid span { font-size: .92rem; } }
 @media (max-width: 520px) { .cred-grid div { padding: 4px 10px; } }
+
+/* Readability across the site: darker gold on white/cream, brighter gold and solid white on blue */
+:root { --gold-text: #7d5f16; --gold-bright: #f0d48a; }
+.ww-num, .blog-card .tag, .timeline li strong, .ht-title, .ht-year, .eat-quote cite, .hp-toc > span, .hoa-body h4, .reason-num { color: var(--gold-text); }
+.sg-num { color: var(--gold-text); opacity: 1; }
+.quote-band { background: #2b5e9e; }
+.quote-band p, .rv-src .rv-count, .rv-src a, .bg-stat strong, .wp-val.wp-dep, .nb-tile-more { color: var(--gold-bright); }
+.rv-src a { border-bottom-color: rgba(240,212,138,.7); }
+.nb-tile-homes { color: #fff; }
+.wp-note, .wp-note em, .wp-link em, .wp-row-head span, .sg-feature p, .nb-guide-text { color: #fff; }
+.mr-b-assess { color: #12304a; }
+.rv-all, .faq-more a, .mr-b-other { color: #2b5e9e; }
+.todo-map { opacity: 1; color: #1a5f78; }
