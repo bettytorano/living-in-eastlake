@@ -1512,3 +1512,4 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .mkt-band-stats dt { color: #fff; }
 .mkt-band-stats div { border-left-color: #f0d48a; }
 @media (max-width: 520px) { .mkt-band-stats dt { font-size: .7rem; } .cred-grid span { font-size: .92rem; } }
+@media (max-width: 520px) { .cred-grid div { padding: 4px 10px; } }
