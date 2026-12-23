@@ -1530,3 +1530,9 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .bg-stat span, .nb-guide-text { opacity: 1; }
 .nb-tile-guide { background: linear-gradient(160deg, #2b5e9e 0%, #1c3f73 100%); }
 .nb-tile-guide .nb-tile-more, .nb-tile-guide .nb-tile-hoa { color: var(--gold-bright); }
+
+/* Phones: About teaser shows text first, photo after; fire video smaller */
+@media (max-width: 860px) {
+  .mt-local .mt-frame { order: 2; max-width: 420px; margin-inline: auto; }
+  #fire-zones .split > div:last-child { max-width: 260px !important; }
+}
