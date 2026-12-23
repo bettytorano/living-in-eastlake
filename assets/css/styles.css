@@ -1501,3 +1501,14 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .lk-item figcaption { padding: 10px 14px; font-size: .9rem; font-weight: 600; color: var(--navy); }
 @media (max-width: 760px) { .lk-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 480px) { .lk-grid { grid-template-columns: 1fr; } }
+
+/* Readability on phones: darker band backgrounds, brighter gold, solid white small text */
+.cred-band, .stat-band { background: #1c3f73; }
+.cred-grid strong { color: #f0d48a; font-weight: 500; }
+.cred-grid span { color: #fff; font-weight: 400; font-size: .9rem; }
+.cred-grid div { border-left-color: rgba(255,255,255,.25); }
+.mkt-band { background: linear-gradient(135deg, #142f57 0%, #24518f 100%); }
+.mkt-band .eyebrow { color: #f0d48a; }
+.mkt-band-stats dt { color: #fff; }
+.mkt-band-stats div { border-left-color: #f0d48a; }
+@media (max-width: 520px) { .mkt-band-stats dt { font-size: .7rem; } .cred-grid span { font-size: .92rem; } }
