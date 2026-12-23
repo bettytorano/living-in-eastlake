@@ -1526,3 +1526,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
 .mr-b-assess { color: #12304a; }
 .rv-all, .faq-more a, .mr-b-other { color: #2b5e9e; }
 .todo-map { opacity: 1; color: #1a5f78; }
+.reasons-elevated .reason-num, .mr-quote cite, .nb-card-body h4 { color: var(--gold-text); }
+.bg-stat span, .nb-guide-text { opacity: 1; }
+.nb-tile-guide { background: linear-gradient(160deg, #2b5e9e 0%, #1c3f73 100%); }
+.nb-tile-guide .nb-tile-more, .nb-tile-guide .nb-tile-hoa { color: var(--gold-bright); }
