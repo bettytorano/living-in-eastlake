@@ -36,6 +36,7 @@ const SEO_TITLES = {
   "eastlake-neighborhoods-no-mello-roos": "Eastlake Neighborhoods With No Mello-Roos",
   "ultimate-guide-living-in-eastlake": "The Ultimate Guide to Living in Eastlake, CA",
   "eastlake-fire-hazard-zones": "Eastlake Fire Hazard Zones: Why It's House by House",
+  "otay-ranch-village-13-homes-eastlake": "Otay Ranch Village 13: 2,750 Homes Proposed Near Eastlake",
 };
 const ANSWERS = require("./post-answers");
 const tpl = read("about.html");
@@ -96,7 +97,7 @@ ${related.map(card).join("\n")}
   </div>
 </section>
 ${p.reel ? IG : ""}`;
-  page(`blog/${p.slug}.html`, `/blog/${p.slug}`, SEO_TITLES[p.slug] || `${p.title} | Living in Eastlake`, p.desc, p.img, main);
+  page(`blog/${p.slug}.html`, `/blog/${p.slug}`, SEO_TITLES[p.slug] || `${p.title} | Living in Eastlake`, p.desc, p.og || p.img, main);
 }
 
 // Index, grouped by topic

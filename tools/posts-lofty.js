@@ -777,5 +777,82 @@ body: `<figure class="post-video" style="margin:0 auto 28px;max-width:360px">
 <h2>Find Out What Applies to Your Home First</h2>
 <p>Before spending money on changes, find out what actually applies to your home. If you live in Eastlake or anywhere in Chula Vista and want to know your home's fire hazard designation, <a href="/contact">send me a message</a> or call <a href="tel:+16198516028">619-851-6028</a>. I'd be happy to look up your property profile and help you understand what it means for you as a homeowner.</p>
 <p><em>This post is general information, not legal advice. Fire hazard maps and rules can change, so confirm the current requirements for your address with CAL FIRE and the City of Chula Vista.</em></p>`
+},
+{
+slug: "otay-ranch-village-13-homes-eastlake",
+title: "Up to 2,750 Homes Proposed Near Lower Otay Lake: What Eastlake Neighbors Should Know",
+short: "Up to 2,750 homes proposed near Lower Otay Lake",
+desc: "San Diego County is reviewing up to 2,750 homes near Lower Otay Lake. See what's planned, what changed, and what happens next for Eastlake neighbors.",
+date: "2026-12-27", img: "eastlake-otay-lakes.jpg", og: "otay-ranch-village-13-share.jpg", tag: "Eastlake Guide",
+body: `<p><em>Facts checked December 27, 2026</em></p>
+<p>If you drive Otay Lakes Road, walk near the lake, or live in Eastlake, there is a project worth knowing about. San Diego County is reviewing a revised plan for up to 2,750 homes on the hills just north of Lower Otay Lake.</p>
+<p>It is called Otay Ranch Village 13. It is not approved in its current form, and a lot can still change. Here is what the county's own documents say.</p>
+
+<h2>Where Is It?</h2>
+<p>The site is 1,869 acres off Otay Lakes Road, east of Wueste Road. It is in the unincorporated county, right along the eastern edge of Chula Vista. The county describes EastLake Vistas and the Chula Vista Elite Athlete Training Center as about a quarter mile west of the site.</p>
+<p>Because the land is outside city limits, the decision belongs to San Diego County, not the Chula Vista City Council.</p>
+<figure class="post-map" style="margin:28px auto;max-width:560px"><a href="/assets/img/otay-ranch-village-13-area-map.jpg"><img src="/assets/img/otay-ranch-village-13-area-map.jpg" alt="Map showing the proposed Otay Ranch Village 13 site next to Eastlake and Lower Otay Lake." width="1200" height="1500" loading="lazy" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></a>
+<figcaption>Where the homes would go. Locations are approximate.</figcaption></figure>
+
+<h2>What Is Being Proposed?</h2>
+<ul>
+<li>Up to 2,750 homes: 2,123 multi-family and 627 single-family</li>
+<li>A village center with up to 27,000 square feet of neighborhood shops and services</li>
+<li>An elementary school site of about 10 acres</li>
+<li>A 2.3-acre site for a CAL FIRE station and a Sheriff's office</li>
+<li>About 25 acres of public parks</li>
+<li>About 1,445 acres set aside as open space preserve</li>
+</ul>
+<figure class="post-map" style="margin:28px auto;max-width:560px"><a href="/assets/img/otay-ranch-village-13-site-plan.jpg"><img src="/assets/img/otay-ranch-village-13-site-plan.jpg" alt="Site plan for Otay Ranch Village 13 showing homes, school, fire station, parks and open space." width="1200" height="1500" loading="lazy" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></a>
+<figcaption>The county's concept plan from October 2026. It may change.</figcaption></figure>
+
+<h2>What Changed From the First Plan?</h2>
+<p>The county approved an earlier version in November 2020. Environmental groups sued, and the California Attorney General's Office joined the challenge. Wildfire risk was a major concern. A March 2025 settlement led to the plan being reviewed now.</p>
+<div class="table-scroll"><table class="info-table">
+<thead><tr><td></td><th scope="col">2020 plan</th><th scope="col">Revised plan</th></tr></thead>
+<tbody>
+<tr><th scope="row">Total homes</th><td>1,938</td><td>Up to 2,750</td></tr>
+<tr><th scope="row">Single-family homes</th><td>1,881</td><td>627</td></tr>
+<tr><th scope="row">Multi-family homes</th><td>57</td><td>2,123</td></tr>
+<tr><th scope="row">Land to be developed</th><td>About 692 acres</td><td>About 424 acres</td></tr>
+<tr><th scope="row">Land preserved</th><td>About 1,177 acres</td><td>About 1,445 acres</td></tr>
+<tr><th scope="row">Resort</th><td>Yes</td><td>No</td></tr>
+</tbody></table></div>
+<p>In short: more homes, on less land, with more open space and no resort.</p>
+
+<h2>What About Traffic on Otay Lakes Road?</h2>
+<p>The plan would widen Otay Lakes Road from two lanes to four, from Lake Crest Drive to the project's eastern driveway. The county's project page also lists two roundabouts on Otay Lakes Road for access.</p>
+<p>Traffic is one of the topics the new environmental report will study. Until that report is out, nobody can tell you exactly how your daily drive would change.</p>
+
+<h2>What About Wildfire?</h2>
+<p>The settlement calls for stronger wildfire and evacuation measures. According to Times of San Diego, it also requires all-electric buildings, no natural gas lines, and a system to watch for fires. The plan includes the site for a new CAL FIRE station.</p>
+
+<h2>Where Does It Stand Today?</h2>
+<ul>
+<li><strong>October 21, 2026:</strong> The county gave notice that it will prepare a new environmental report.</li>
+<li><strong>November 4, 2026:</strong> A public meeting was scheduled at Camarena Elementary School.</li>
+<li><strong>December 15, 2026:</strong> The first comment period closed.</li>
+<li><strong>Next:</strong> The county prepares a draft report, and the public gets a chance to review it and comment. After that come the county's decisions on the project itself.</li>
+</ul>
+<p>I did not find a construction start date or home prices in the county's notice. If you see either one online, check where it came from.</p>
+
+<h2>What Does This Mean If You Own a Home Nearby?</h2>
+<p>It is too early to say what this would do to home values, and I won't guess. What I can tell you is what to keep an eye on:</p>
+<ul>
+<li>The traffic and evacuation sections of the draft report</li>
+<li>When the road work would happen compared with when homes would open</li>
+<li>Whether the school and fire station sites come with a timeline to build them</li>
+</ul>
+<p>If you are thinking about selling, buyers may ask you about this project. It helps to know the facts, and we can talk about how to handle disclosures before your home goes on the market.</p>
+
+<h2>How to Follow It or Be Heard</h2>
+<p>The county posts documents on its project page: <a href="https://www.sandiegocounty.gov/content/sdc/pds/ceqa/ORV13.html" rel="noopener">Otay Ranch Village 13, County of San Diego</a>. The county's contact for questions is Bianca Lorenzana at <a href="mailto:Bianca.Lorenzana@sdcounty.ca.gov">Bianca.Lorenzana@sdcounty.ca.gov</a>.</p>
+
+<h2>Let's Talk About It</h2>
+<p>I have lived in Eastlake since 1987, and I have been a licensed agent since 2013. I'll keep following this one and share what I learn in plain English.</p>
+<p>Do you welcome this project, or do you have concerns? And if you are wondering how it fits with your own plans to buy, sell, or stay put, call or text me at <a href="tel:+16198516028">619-851-6028</a>.</p>
+<p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
+<p><em>This article is general information, not legal or investment advice. Plans can change, so check the county's project page for the latest.</em></p>
+<p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandiegocounty.gov/content/sdc/pds/ceqa/ORV13.html" rel="noopener">County of San Diego project page</a>; <a href="https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/ORV13/Notice%20of%20Preparation%20with%20Figures.pdf" rel="noopener">County Notice of Preparation, October 21, 2026</a>; <a href="https://timesofsandiego.com/business/2025/03/26/otay-ranch-village-development-can-proceed-after-parties-agree-to-limit-wildfire-risks/" rel="noopener">Times of San Diego, March 2025</a></p>`
 }
 ];

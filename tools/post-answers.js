@@ -22,5 +22,6 @@ module.exports = {
   "eastlake-neighborhoods-no-mello-roos": "Which Eastlake, Chula Vista neighborhoods have no Mello-Roos? Many homes in Eastlake's original neighborhoods no longer pay it, but Mello-Roos varies by parcel, so the only way to know is to check that home's property tax bill.",
   "san-diego-country-club-chula-vista": "Where is the historic San Diego Country Club? It's in Chula Vista, a short drive from Eastlake. It opened in 1921, making it one of the oldest golf courses in San Diego County.",
   "is-now-a-good-time-to-sell-chula-vista": "Is now a good time to sell a home in Chula Vista or Eastlake? It depends on your goals, your home and recent sales nearby more than on headlines. Pricing it right and preparing it well matter in any market.",
-  "eastlake-fire-hazard-zones": "Fire hazard designations in Eastlake can change from one house to the next. Check both California's fire hazard severity zone map and Chula Vista's local vegetation management area for your specific address before you make changes or sell."
+  "eastlake-fire-hazard-zones": "Fire hazard designations in Eastlake can change from one house to the next. Check both California's fire hazard severity zone map and Chula Vista's local vegetation management area for your specific address before you make changes or sell.",
+  "otay-ranch-village-13-homes-eastlake": "San Diego County is reviewing a revised plan for up to 2,750 homes on the hills just north of Lower Otay Lake, next to Eastlake. It is not approved in its current form, and a lot can still change."
 };
