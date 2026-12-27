@@ -792,7 +792,7 @@ body: `<p><em>Facts checked December 27, 2026</em></p>
 <p>The site is 1,869 acres off Otay Lakes Road, east of Wueste Road. It is in the unincorporated county, right along the eastern edge of Chula Vista. The county describes EastLake Vistas and the Chula Vista Elite Athlete Training Center as about a quarter mile west of the site.</p>
 <p>Because the land is outside city limits, the decision belongs to San Diego County, not the Chula Vista City Council.</p>
 <figure class="post-map" style="margin:28px auto;max-width:560px"><a href="/assets/img/otay-ranch-village-13-area-map.jpg"><img src="/assets/img/otay-ranch-village-13-area-map.jpg" alt="Map showing the proposed Otay Ranch Village 13 site next to Eastlake and Lower Otay Lake." width="1200" height="1500" loading="lazy" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></a>
-<figcaption>Where the homes would go. Locations are approximate.</figcaption></figure>
+<figcaption style="text-align:center;font-size:.9rem;margin-top:8px">Where the homes would go. Locations are approximate.</figcaption></figure>
 
 <h2>What Is Being Proposed?</h2>
 <ul>
@@ -804,7 +804,7 @@ body: `<p><em>Facts checked December 27, 2026</em></p>
 <li>About 1,445 acres set aside as open space preserve</li>
 </ul>
 <figure class="post-map" style="margin:28px auto;max-width:560px"><a href="/assets/img/otay-ranch-village-13-site-plan.jpg"><img src="/assets/img/otay-ranch-village-13-site-plan.jpg" alt="Site plan for Otay Ranch Village 13 showing homes, school, fire station, parks and open space." width="1200" height="1500" loading="lazy" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></a>
-<figcaption>The county's concept plan from October 2026. It may change.</figcaption></figure>
+<figcaption style="text-align:center;font-size:.9rem;margin-top:8px">The county's concept plan from October 2026. It may change.</figcaption></figure>
 
 <h2>What Changed From the First Plan?</h2>
 <p>The county approved an earlier version in November 2020. Environmental groups sued, and the California Attorney General's Office joined the challenge. Wildfire risk was a major concern. A March 2025 settlement led to the plan being reviewed now.</p>
