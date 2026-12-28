@@ -37,6 +37,7 @@ const SEO_TITLES = {
   "ultimate-guide-living-in-eastlake": "The Ultimate Guide to Living in Eastlake, CA",
   "eastlake-fire-hazard-zones": "Eastlake Fire Hazard Zones: Why It's House by House",
   "otay-ranch-village-13-homes-eastlake": "Otay Ranch Village 13: 2,750 Homes Proposed Near Eastlake",
+  "san-diego-market-update-eastlake-dec-21-27-2026": "San Diego Market Update for Eastlake Homeowners: Dec 21 to 27",
 };
 const ANSWERS = require("./post-answers");
 const tpl = read("about.html");

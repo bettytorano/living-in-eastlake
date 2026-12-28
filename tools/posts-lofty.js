@@ -854,5 +854,32 @@ body: `<p><em>Facts checked December 27, 2026</em></p>
 <p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
 <p><em>This article is general information, not legal or investment advice. Plans can change, so check the county's project page for the latest.</em></p>
 <p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandiegocounty.gov/content/sdc/pds/ceqa/ORV13.html" rel="noopener">County of San Diego project page</a>; <a href="https://www.sandiegocounty.gov/content/dam/sdc/pds/ceqa/ORV13/Notice%20of%20Preparation%20with%20Figures.pdf" rel="noopener">County Notice of Preparation, October 21, 2026</a>; <a href="https://timesofsandiego.com/business/2025/03/26/otay-ranch-village-development-can-proceed-after-parties-agree-to-limit-wildfire-risks/" rel="noopener">Times of San Diego, March 2025</a></p>`
+},
+{
+slug: "san-diego-market-update-eastlake-dec-21-27-2026",
+title: "San Diego Market Update for Eastlake Homeowners: Dec 21 to 27",
+short: "San Diego market update for Eastlake homeowners: Dec 21 to 27",
+desc: "What San Diego County's Christmas week numbers mean for Eastlake homeowners in Chula Vista, plus where to find Eastlake-only sales and prices.",
+date: "2026-12-28", img: "san-diego-market-update-2026-12-21-27-wide.jpg", tag: "Selling",
+body: `<p><em>Numbers checked December 28, 2026</em></p>
+<p><em>🎥 Presented using my AI avatar. Market research, analysis, and commentary by Betty Torano, REALTOR®.</em></p>
+<figure style="margin:24px auto 28px;max-width:440px"><img src="/assets/img/san-diego-market-update-2026-12-21-27.jpg" alt="San Diego County market numbers for December 21 to 27, 2026, with Betty Torano in front of a satellite map of the county" width="1080" height="1170" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></figure>
+<p>If you own a home in Eastlake, you've probably wondered how the wider San Diego market is doing. Here's a quick look at Christmas week across the county, and how to read it from here in Chula Vista.</p>
+<p><strong>Please note:</strong> the weekly numbers below are for all of San Diego County, not Eastlake alone.</p>
+
+<h2>What Did the County Market Do During Christmas Week?</h2>
+<ul><li><strong>New listings:</strong> 90, down from 308</li><li><strong>Homes sold:</strong> 182, down from 300</li><li><strong>Under contract:</strong> 257, down from 346</li><li><strong>Total active listings:</strong> 4,365, down from 4,634</li><li><strong>Average days on market:</strong> 46, up from 42</li><li><strong>Median home sold price:</strong> $859,750, compared with $861,000</li><li><strong>30-year fixed mortgage rate:</strong> 7.42%, compared with 7.40%</li></ul>
+
+<h2>How Does Eastlake Compare?</h2>
+<p>Only a handful of Eastlake homes sell in a typical week, so I track Eastlake by the month. In November 2026, 10 Eastlake homes sold, with a median sale price of $867,500 and an average of 21 days on market.</p><p>That's a full month in one community, and the county numbers above are a single holiday week, so they aren't a direct comparison. For prices by neighborhood, see the <a href="/eastlake-market-report">Eastlake market report</a>.</p>
+
+<h2>Why Can the Median Price Move From Week to Week?</h2>
+<p>The median covers all home types sold: single-family homes, condos and townhomes. If more condos sell one week and more large houses the next, the median can move even when the value of your own home hasn't.</p>
+
+<h2>What Should You Look at Before Selling in Eastlake?</h2>
+<p>County numbers are good background. For your own home, recent sales nearby matter more, along with your floor plan, lot, condition, HOA dues and any Mello-Roos. These two guides can help:</p><ul><li><a href="/mello-roos-eastlake">Mello-Roos in Eastlake: who pays and how to check any home</a></li><li><a href="/home-value">What's my Eastlake home worth?</a></li></ul>
+
+<h2>My Take</h2>
+<p>Holiday weeks are usually quieter, so I wouldn't judge the market by this one. If you're thinking about a move in 2027, I'm happy to go over the recent sales closest to your home.</p><p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty of Southern California, Inc. | DRE# 01922296<br>Call or text <a href="tel:+16198516028">619-851-6028</a></p><p><em>Sources: California Regional MLS (CRMLS), San Diego County single-family homes, condos and townhomes, December 21 to 27, 2026, pulled December 28, 2026. Weekly numbers are a snapshot, and some sales are reported late. Mortgage rate: <a rel="noopener" href="https://www.mortgagenewsdaily.com/mortgage-rates/mnd">Mortgage News Daily</a> 30-year fixed index, December 24, 2026. Your rate will depend on your own loan. Information is believed reliable but not guaranteed, and this is not financial, tax or legal advice. Cover image map: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (modified). Boundary © OpenStreetMap contributors.</em></p>`
 }
 ];
