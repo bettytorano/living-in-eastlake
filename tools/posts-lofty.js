@@ -818,6 +818,7 @@ body: `<p><em>Facts checked December 27, 2026</em></p>
 <tr><th scope="row">Land preserved</th><td>About 1,177 acres</td><td>About 1,445 acres</td></tr>
 <tr><th scope="row">Resort</th><td>Yes</td><td>No</td></tr>
 </tbody></table></div>
+<p><em>Multi-family means attached homes, such as condos, townhomes or apartments. The County's notice doesn't say how many of each.</em></p>
 <p>In short: more homes, on less land, with more open space and no resort.</p>
 
 <h2>What About Traffic on Otay Lakes Road?</h2>
