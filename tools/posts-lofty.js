@@ -860,7 +860,7 @@ slug: "san-diego-market-update-eastlake-dec-21-27-2026",
 title: "San Diego Market Update for Eastlake Homeowners: Dec 21 to 27",
 short: "San Diego market update for Eastlake homeowners: Dec 21 to 27",
 desc: "What San Diego County's Christmas week numbers mean for Eastlake homeowners in Chula Vista, plus where to find Eastlake-only sales and prices.",
-date: "2026-12-28", img: "san-diego-market-update-2026-12-21-27-wide.jpg", tag: "Selling",
+date: "2026-12-28", img: "san-diego-market-update-2026-12-21-27-wide.jpg", hero: "hero-eastlake.jpg", tag: "Selling",
 body: `<p><em>Numbers checked December 28, 2026</em></p>
 <p><em>🎥 Presented using my AI avatar. Market research, analysis, and commentary by Betty Torano, REALTOR®.</em></p>
 <figure style="margin:24px auto 28px;max-width:440px"><img src="/assets/img/san-diego-market-update-2026-12-21-27.jpg" alt="San Diego County market numbers for December 21 to 27, 2026, with Betty Torano in front of a satellite map of the county" width="1080" height="1170" style="width:100%;height:auto;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.12)"></figure>

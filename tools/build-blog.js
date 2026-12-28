@@ -66,7 +66,7 @@ const card = p => `      <a class="blog-card" href="/blog/${p.slug}">
 for (const p of posts) {
   const related = posts.filter(o => o.slug !== p.slug && o.tag === p.tag).concat(posts.filter(o => o.slug !== p.slug && o.tag !== p.tag)).slice(0, 3);
   const main = `
-<section class="hero-light" style="--hero-img: url('/assets/img/${p.img}')">
+<section class="hero-light" style="--hero-img: url('/assets/img/${p.hero || p.img}')">
   <div class="wrap">
     <span class="eyebrow"><a href="/blog">Blog</a> · ${p.tag}</span>
     <h1 class="post-title">${p.title}</h1>
