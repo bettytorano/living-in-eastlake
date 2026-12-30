@@ -882,5 +882,54 @@ body: `<p><em>Numbers checked December 28, 2026</em></p>
 
 <h2>My Take</h2>
 <p>Holiday weeks are usually quieter, so I wouldn't judge the market by this one. If you're thinking about a move in 2027, I'm happy to go over the recent sales closest to your home.</p><p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty of Southern California, Inc. | DRE# 01922296<br>Call or text <a href="tel:+16198516028">619-851-6028</a></p><p><em>Sources: California Regional MLS (CRMLS), San Diego County single-family homes, condos and townhomes, December 21 to 27, 2026, pulled December 28, 2026. Weekly numbers are a snapshot, and some sales are reported late. Mortgage rate: <a rel="noopener" href="https://www.mortgagenewsdaily.com/mortgage-rates/mnd">Mortgage News Daily</a> 30-year fixed index, December 24, 2026. Your rate will depend on your own loan. Information is believed reliable but not guaranteed, and this is not financial, tax or legal advice. Cover image map: Sentinel-2 cloudless 2016 by EOX, CC BY 4.0 (modified). Boundary © OpenStreetMap contributors.</em></p>`
+},
+{
+slug: "lower-otay-lake-drinking-water-reservoir",
+title: "Did You Know Lower Otay Lake Is a Drinking Water Reservoir?",
+short: "Did you know Lower Otay Lake is a drinking water reservoir?",
+desc: "Lower Otay Lake near Eastlake is a City of San Diego drinking water reservoir. See its history, the 1916 dam break, and what you can do there today.",
+date: "2026-12-30", img: "eastlake-otay-lakes.jpg", tag: "Eastlake History",
+body: `<p><em>Facts checked December 30, 2026</em></p>
+<p>In the early 1970s, my family's Sunday afternoon entertainment was a drive to the Otay Lakes. My father would be driving. Everything along Otay Lakes Road was rural back then. There was no Eastlake and no Otay Ranch, just farmland, and you could see cows grazing on the hills. It was a really nice drive, and we just drove around the lake.</p>
+<p>I have lived in Eastlake since 1987, and I only just learned that Lower Otay Lake is a drinking water reservoir.</p>
+<p>If you didn't know either, here is the story behind the lake on Eastlake's eastern edge.</p>
+
+<h2>Who Owns Lower Otay Lake?</h2>
+<p>The City of San Diego. The address is in Chula Vista, but the reservoir is part of San Diego's water system. It was connected to that system in 1906, through the Bonita Pipeline.</p>
+
+<h2>Who Drinks the Water?</h2>
+<p>The water is treated first at the Otay Water Treatment Plant, next to the reservoir. The City of San Diego says the plant serves an estimated 100,000 customers in the southern section of the city and can treat up to 34 million gallons a day. It began operating in 1914.</p>
+
+<h2>What Happened to the First Dam?</h2>
+<p>The first Lower Otay Dam was finished in 1897. On January 27, 1916, after weeks of heavy rain, it burst.</p>
+<p>The City describes a wall of water 40 feet high that destroyed buildings and bridges on its way to San Diego Bay. The president of the Chula Vista Heritage Museum told NBC 7 that the water covered the 10 miles to the coast in about 48 minutes. An estimated 22 people died in the flood.</p>
+<p>The dam was rebuilt in 1918 as a concrete structure 149 feet high. It was renamed Savage Dam for H. N. Savage, who directed its construction.</p>
+
+<h2>Did a Rainmaker Cause the Flood?</h2>
+<p>It is one of San Diego's best-known stories. The City had hired a "rainmaker" named Charles Hatfield to help fill its reservoirs. Then came the storms. The City refused to pay his $10,000 fee, and he sued and lost.</p>
+<p>The museum's president told NBC 7 that Hatfield did not cause the flood. Three large Pacific storms had stayed over the county for two weeks.</p>
+
+<h2>How Big Is the Lake?</h2>
+<ul>
+<li>About 1,100 acres on the surface when full</li>
+<li>Up to 137.5 feet deep</li>
+<li>25 miles of shoreline</li>
+</ul>
+
+<h2>What Can You Do There Today?</h2>
+<div class="table-scroll"><table class="info-table">
+<thead><tr><th scope="col">Place</th><th scope="col">What to know</th></tr></thead>
+<tbody>
+<tr><th scope="row">Lower Otay Reservoir<br>1500 Wueste Road</th><td>Fishing, kayaks and canoes, picnic tables and barbecue areas. Open Wednesday, Saturday and Sunday, sunrise to sunset. Closed the second Wednesday of each month. Fishing and boating fees apply.</td></tr>
+<tr><th scope="row">Otay Lakes County Park<br>2270 Wueste Road</th><td>78 acres with trails, picnic areas and a native plant garden. Open daily from 9:30 a.m. to sunset. Parking is $5.</td></tr>
+</tbody></table></div>
+<p>Swimming and wading are not allowed in the reservoir.</p>
+<p><strong>Before you go:</strong> as of December 2026, the City says the boat launch ramp is closed because of low water levels. It also reported a fish die-off this month that it believes is tied to natural seasonal changes in the water. The County says its park playground is closed for renovations. Check both pages below for the latest.</p>
+
+<h2>Do You Have a Memory of the Lake?</h2>
+<p>Did your family go fishing, have picnics, or just take a Sunday drive like mine did? I would love to hear it. Call or text me at <a href="tel:+16198516028">619-851-6028</a>.</p>
+<p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
+<p><em>This article is general information. Hours, fees and conditions can change, so check with the City and County before you visit.</em></p>
+<p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandiego.gov/reservoirs-lakes/lower-otay-reservoir" rel="noopener">City of San Diego, Lower Otay Reservoir</a>; <a href="https://www.sandiego.gov/public-utilities/customer-service/water-wastewater-facilities" rel="noopener">City of San Diego, water facilities</a>; <a href="https://www.sandiego.gov/insidesd/miramar-and-otay-water-treatment-plants-earn-national-awards" rel="noopener">Inside San Diego, November 2023</a>; <a href="https://www.sandiego.gov/digital-archives-photos/savage-dam-previously-called-lower-otay-dam" rel="noopener">City of San Diego Digital Archives, Savage Dam</a>; <a href="https://www.sandiego.gov/sites/default/files/otay-program-brochure.pdf" rel="noopener">City of San Diego, Otay rules brochure</a>; <a href="https://www.nbcsandiego.com/news/local/great-flood-of-1916-centennial-exhibit-chula-vista-heritage-museum/119142/" rel="noopener">NBC 7 San Diego, March 2016</a>; <a href="https://www.sdparks.org/content/sdparks/en/park-pages/OtayLakes.html" rel="noopener">San Diego County Parks, Otay Lakes</a></p>`
 }
 ];
