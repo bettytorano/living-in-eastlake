@@ -1536,3 +1536,7 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   .mt-local .mt-frame { order: 2; max-width: 420px; margin-inline: auto; }
   #fire-zones .split > div:last-child { max-width: 260px !important; }
 }
+
+/* Neighborhood cards: full-width "Learn more" button (12/31/26) */
+.nb-card-body .btn.nb-guide { display: block; margin-top: 12px; padding: 13px 18px; background: var(--brand); color: #fff; font-size: 1rem; font-weight: 700; text-align: center; text-decoration: none; }
+.nb-card-body .btn.nb-guide:hover { background: var(--brand-dark); color: #fff; }
