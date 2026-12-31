@@ -1537,6 +1537,10 @@ section[id], [id].nb-card, h2[id] { scroll-margin-top: 96px; }
   #fire-zones .split > div:last-child { max-width: 260px !important; }
 }
 
-/* Neighborhood cards: full-width "Learn more" button (12/31/26) */
-.nb-card-body .btn.nb-guide { display: block; margin-top: 12px; padding: 13px 18px; background: var(--brand); color: #fff; font-size: 1rem; font-weight: 700; text-align: center; text-decoration: none; }
+/* Neighborhood cards: "Learn more" button lines up with the two buttons above it (12/31/26) */
+.nb-card-body { container-type: inline-size; }
+.nb-card-body .nb-links { display: grid; grid-template-columns: auto auto; width: fit-content; max-width: 100%; }
+.nb-card-body .nb-links .btn { text-align: center; }
+.nb-card-body .btn.nb-guide { grid-column: 1 / -1; margin-top: 0; padding: 13px 18px; background: var(--brand); color: #fff; font-size: 1rem; font-weight: 700; text-decoration: none; }
 .nb-card-body .btn.nb-guide:hover { background: var(--brand-dark); color: #fff; }
+@container (max-width: 455px) { .nb-card-body .nb-links { grid-template-columns: 1fr; width: 100%; } }
