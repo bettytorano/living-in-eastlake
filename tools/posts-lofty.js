@@ -235,6 +235,7 @@ body: `<p>Eastlake Greens unfolds around the fairways of the Enagic Golf Club at
 
 <h2>Homes and Architecture</h2>
 <p>The Greens offers one of the most diverse collections of homes in Eastlake, from townhomes and single-family homes in every size to gated custom residences on golf course view lots. That range makes it possible to start out, move up or settle in without ever leaving the neighborhood.</p>
+<p>Curious about prices? See <a href="/blog/eastlake-greens-home-sales-november-2026">what Eastlake Greens homes sold for in November 2026</a>.</p>
 
 <h2>A Note on Property Taxes</h2>
 <p>Mello-Roos in the Greens varies from home to home. Some properties no longer carry Mello-Roos, while others still do. The northern portion of the Greens is also in the city's Eastlake Maintenance District #1, an open space maintenance assessment that is not Mello-Roos.</p>
@@ -982,5 +983,65 @@ body: `<p><em>Facts checked December 28, 2026</em></p>
 <p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
 <p><em>This article is general information, not legal, financial or investment advice. Toll plans and dates can change, so check with SANDAG for the latest.</em></p>
 <p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/funding/budget/sandag-program-budget-fy-2027.pdf" rel="noopener">SANDAG FY 2027 Program Budget, May 8, 2026</a>; <a href="https://ncpipeline.substack.com/p/sandag-sr-125-debt-plan" rel="noopener">North County Pipeline, September 15, 2026</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/legislative-program/2025-legislative-and-policy-program.pdf" rel="noopener">SANDAG 2025 Legislative Program (Resolution 2023-11)</a>; <a href="https://www.sandag.org/projects-and-programs/roads-and-highways/fastrak" rel="noopener">SANDAG FasTrak page</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/projects-and-programs/roads-and-highways/fastrak/fastrak-terms-and-conditions.pdf" rel="noopener">SANDAG FasTrak terms</a>; <a href="https://www.sandag.org/projects-and-programs/roads-and-highways/fastrak/veterans-toll-exemption-program" rel="noopener">SANDAG Veterans Toll Exemption Program</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/projects-and-programs/borders-and-interregional-collaboration/binational/south-bay-expressway-sr-125-toll-fact-sheet-2017-12-01.pdf" rel="noopener">SANDAG South Bay Expressway fact sheet, 2017</a></p>`
+},
+{
+slug: "eastlake-greens-home-sales-november-2026",
+title: "What Did Eastlake Greens Homes Sell For in November 2026?",
+short: "What did Eastlake Greens homes sell for in November 2026?",
+desc: "What did Eastlake Greens homes sell for in November 2026? See all four sales, the $1,024,750 average, and why a bigger home sold for less.",
+date: "2026-12-31", img: "eastlake-greens-golf-view-1.jpg", og: "eastlake-greens-november-2026-share.jpg", tag: "Neighborhoods",
+body: `<p><em>Sales from CRMLS, November 2026. Checked December 31, 2026</em></p>
+<p>Four detached homes sold in Eastlake Greens, Chula Vista, in November 2026. The average sale price was <strong>$1,024,750</strong>, and the four sales ranged from <strong>$850,000 to $1,210,000</strong>.</p>
+<p>The most interesting part: the bigger home didn't always sell for more. Here's what each one sold for, and what it can tell you if you own a home in the Greens or hope to buy one.</p>
+
+<h2>How Many Homes Sold in Eastlake Greens in November?</h2>
+<p>Four detached single-family homes closed in November 2026. Here they are from lowest to highest price:</p>
+<div class="table-scroll"><table class="info-table">
+<thead><tr><th scope="col">Sale price</th><th scope="col">Size</th><th scope="col">Price per square foot (about)</th></tr></thead>
+<tbody>
+<tr><th scope="row">$850,000</th><td>2,236 sq ft</td><td>$380</td></tr>
+<tr><th scope="row">$890,000</th><td>1,613 sq ft</td><td>$552</td></tr>
+<tr><th scope="row">$1,149,000</th><td>1,895 sq ft</td><td>$606</td></tr>
+<tr><th scope="row">$1,210,000</th><td>2,387 sq ft</td><td>$507</td></tr>
+</tbody></table></div>
+<p>Average sale price: $1,024,750. Price per square foot is each sale price divided by its size, rounded.</p>
+
+<h2>Why an Average and Not a Median?</h2>
+<p>With fewer than five sales, I use the average and show every sale, so you can see the whole picture. A median of four numbers can hide how far apart they are. When a neighborhood has five or more sales in a month, I use the median.</p>
+
+<h2>Why Did a Bigger Home Sell for Less?</h2>
+<p>The 2,236 square foot home sold for $850,000, while the 1,613 square foot home sold for $890,000. Size is only one part of a home's value. In the Greens, these can matter just as much:</p>
+<ul>
+<li><strong>Floor plan:</strong> how the space is laid out, and where the bedrooms are.</li>
+<li><strong>Lot and view:</strong> many Greens homes look out over the Enagic Golf Club at Eastlake. Location on the course, privacy and yard size all play a part.</li>
+<li><strong>Upgrades and condition:</strong> an updated kitchen, new flooring or a newer roof can change the price a lot.</li>
+<li><strong>HOA and Mello-Roos:</strong> every Greens home is in the Eastlake II association, and some also have a sub-association or Mello-Roos. Buyers add those costs to the monthly payment.</li>
+</ul>
+<p>The MLS numbers don't tell us which of these made the difference for each home, so I won't guess. That's why I always look at the homes themselves, not just the numbers.</p>
+
+<h2>What Does This Mean if You Own a Home in the Greens?</h2>
+<p>Four sales is a small number, and one month can swing a lot. Your home's value depends most on the recent sales that are closest to it in size, layout, location and condition. An average for the whole neighborhood is a starting point, not a price for your home.</p>
+<p>If you're curious, I can send you the recent sales closest to your home. You can also request a <a href="/home-value">free home value</a>.</p>
+
+<h2>What Does This Mean if You're Buying in the Greens?</h2>
+<p>In November, detached homes in the Greens sold from $850,000 to $1,210,000. That gives you a sense of the range, but it changes month to month. Before you make an offer, compare the home with the most recent nearby sales, and ask about HOA dues and Mello-Roos for that address.</p>
+
+<h2>How Does the Greens Compare With the Rest of San Diego County?</h2>
+<p>For the bigger picture, see my <a href="/blog/san-diego-market-update-eastlake-dec-21-27-2026">weekly San Diego County market update</a> and my monthly <a href="/eastlake-market-report">Eastlake market report</a>. To learn more about the neighborhood itself, read <a href="/blog/living-in-eastlake-greens">Living in Eastlake Greens</a>.</p>
+
+<h2>Quick Answers</h2>
+<h3>What was the average home price in Eastlake Greens in November 2026?</h3>
+<p>$1,024,750, based on four detached homes that sold that month.</p>
+<h3>What was the price range?</h3>
+<p>From $850,000 for a 2,236 square foot home to $1,210,000 for a 2,387 square foot home.</p>
+<h3>What ZIP code is Eastlake Greens in?</h3>
+<p>Eastlake Greens is in Chula Vista, CA 91915.</p>
+
+<h2>Let's Talk About It</h2>
+<p>I've lived in Eastlake since 1987 and have been a REALTOR® since 2013, so I've watched the Greens grow from open land. Every month I look at what sold in our neighborhoods so I can give you the real story behind the numbers.</p>
+<p>Do you own a home in the Greens? Call or text me at <a href="tel:+16198516028">619-851-6028</a>, and I'll send you the recent sales closest to you. No pressure, just good information.</p>
+<p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
+<p><em>This article is general information, not an appraisal or a price opinion for any specific home. Sales data from CRMLS is deemed reliable but not guaranteed and may not include homes sold without the MLS.</em></p>
+<p class="post-sources"><strong>Source:</strong> CRMLS closed sales, Eastlake Greens, Chula Vista, November 2026.</p>`
 }
 ];

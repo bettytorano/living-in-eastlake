@@ -40,6 +40,7 @@ const SEO_TITLES = {
   "san-diego-market-update-eastlake-dec-21-27-2026": "San Diego Market Update for Eastlake Homeowners: Dec 21 to 27",
   "lower-otay-lake-drinking-water-reservoir": "Lower Otay Lake: The Drinking Water Reservoir Near Eastlake",
   "when-will-sr-125-tolls-end-eastlake": "When Will the SR-125 Tolls End? An Eastlake Update",
+  "eastlake-greens-home-sales-november-2026": "Eastlake Greens Home Prices: November 2026 Sales | Chula Vista",
 };
 const ANSWERS = require("./post-answers");
 const tpl = read("about.html");
