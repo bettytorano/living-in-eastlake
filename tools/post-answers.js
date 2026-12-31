@@ -24,5 +24,6 @@ module.exports = {
   "is-now-a-good-time-to-sell-chula-vista": "Is now a good time to sell a home in Chula Vista or Eastlake? It depends on your goals, your home and recent sales nearby more than on headlines. Pricing it right and preparing it well matter in any market.",
   "eastlake-fire-hazard-zones": "Fire hazard designations in Eastlake can change from one house to the next. Check both California's fire hazard severity zone map and Chula Vista's local vegetation management area for your specific address before you make changes or sell.",
   "otay-ranch-village-13-homes-eastlake": "San Diego County is reviewing a revised plan for up to 2,750 homes on the hills just north of Lower Otay Lake, next to Eastlake. It is not approved in its current form, and a lot can still change.",
-  "lower-otay-lake-drinking-water-reservoir": "Is Lower Otay Lake a drinking water reservoir? Yes. The lake on the eastern edge of Eastlake, Chula Vista belongs to the City of San Diego, and it has been part of the City's water system since 1906."
+  "lower-otay-lake-drinking-water-reservoir": "Is Lower Otay Lake a drinking water reservoir? Yes. The lake on the eastern edge of Eastlake, Chula Vista belongs to the City of San Diego, and it has been part of the City's water system since 1906.",
+  "when-will-sr-125-tolls-end-eastlake": "When will the SR-125 tolls end? There is no approved end date. SANDAG staff estimate tolls could continue until sometime between 2033 and 2035. The year 2027 is when the road's bonds can first be paid off early."
 };

@@ -907,5 +907,80 @@ body: `<p><em>Facts checked December 30, 2026</em></p>
 <p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
 <p><em>This article is general information. Hours, fees and conditions can change, so check with the City and County before you visit.</em></p>
 <p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandiego.gov/reservoirs-lakes/lower-otay-reservoir" rel="noopener">City of San Diego, Lower Otay Reservoir</a>; <a href="https://www.sandiego.gov/public-utilities/customer-service/water-wastewater-facilities" rel="noopener">City of San Diego, water facilities</a>; <a href="https://www.sandiego.gov/insidesd/miramar-and-otay-water-treatment-plants-earn-national-awards" rel="noopener">Inside San Diego, November 2023</a>; <a href="https://www.sandiego.gov/digital-archives-photos/savage-dam-previously-called-lower-otay-dam" rel="noopener">City of San Diego Digital Archives, Savage Dam</a>; <a href="https://www.sandiego.gov/sites/default/files/otay-program-brochure.pdf" rel="noopener">City of San Diego, Otay rules brochure</a>; <a href="https://www.nbcsandiego.com/news/local/great-flood-of-1916-centennial-exhibit-chula-vista-heritage-museum/119142/" rel="noopener">NBC 7 San Diego, March 2016</a>; <a href="https://www.sdparks.org/content/sdparks/en/park-pages/OtayLakes.html" rel="noopener">San Diego County Parks, Otay Lakes</a></p>`
+},
+{
+slug: "when-will-sr-125-tolls-end-eastlake",
+title: "When Will the SR-125 Tolls End? What Eastlake Drivers Should Know",
+short: "When will the SR-125 tolls end?",
+desc: "Are the SR-125 tolls ending in 2027? See the latest SANDAG timeline, why tolls may last into the 2030s, and what Eastlake drivers can do now.",
+date: "2026-12-31", img: "sr-125-toll-road-sign.jpg", og: "sr-125-tolls-share.jpg", tag: "Eastlake Guide",
+body: `<p><em>Facts checked December 28, 2026</em></p>
+<p>If you live in Eastlake, you may have heard that the tolls on the 125 are going away in 2027. The short answer: I found no approved date for the tolls to end, and the latest timeline is later than 2027.</p>
+<p>According to a September 2026 news report, SANDAG staff now expect to pay off the road's bond debt by 2030 and to keep collecting tolls until sometime between 2033 and 2035. That is a staff estimate, not a guarantee. Here is how it works, in plain English.</p>
+
+<h2>Who Runs the Toll Road?</h2>
+<p>SANDAG, our regional transportation agency, operates the SR-125 Toll Road, also called the South Bay Expressway. It is a 10-mile stretch between SR-54 in Spring Valley and SR-905 in Otay Mesa.</p>
+<p>The road opened in 2007. In 2011, SANDAG took over the lease to operate it and borrowed money to do that. Under the current agreement, the lease is scheduled to end in 2042. The goal being discussed is to end the tolls earlier than that.</p>
+
+<h2>Weren't the Tolls Supposed to End in 2027?</h2>
+<p>That was a stated goal. SANDAG's Resolution 2023-11 declared support for "eliminating the debt and toll-only operations on the SR-125 by 2027."</p>
+<p>The year 2027 still matters, but for a different reason. North County Pipeline reports that July 1, 2027 is the first "call date" on the bonds. In simple terms, that is the first date SANDAG can start paying them off early. It is not a date for the tolls to stop.</p>
+
+<h2>What Is the Latest Timeline?</h2>
+<div class="table-scroll"><table class="info-table">
+<thead><tr><th scope="col">Date</th><th scope="col">What is expected</th><th scope="col">Where it comes from</th></tr></thead>
+<tbody>
+<tr><th scope="row">July 1, 2027</th><td>First date the bonds can be paid off early</td><td>News report, September 2026</td></tr>
+<tr><th scope="row">April 2028</th><td>Draft environmental document for road and bridge repairs</td><td>SANDAG budget</td></tr>
+<tr><th scope="row">April 2029</th><td>Final environmental document for those repairs</td><td>SANDAG budget</td></tr>
+<tr><th scope="row">By 2030</th><td>Bond debt paid off, under the staff plan</td><td>News report, September 2026</td></tr>
+<tr><th scope="row">2033 to 2035</th><td>Tolls expected to end, according to SANDAG staff</td><td>News report, September 2026</td></tr>
+<tr><th scope="row">2042</th><td>SANDAG's lease on the road is scheduled to end</td><td>SANDAG budget</td></tr>
+</tbody></table></div>
+<p>Any of these dates could move. The budget still lists the construction dates for the repairs as "to be determined."</p>
+
+<h2>Why Not End the Tolls as Soon as the Debt Is Paid?</h2>
+<p>Paying off the debt is only the first part. The road also has to be ready to go back to Caltrans, the state highway agency.</p>
+<ul>
+<li><strong>Repairs:</strong> SANDAG's budget includes a project to study the work needed on pavement, bridges and other parts of the road. That study is set to begin in the budget year that ends June 30, 2027.</li>
+<li><strong>The handover:</strong> North County Pipeline reports that required upgrades and the transfer to Caltrans are why tolls could continue after the debt is gone.</li>
+<li><strong>Early planning:</strong> SANDAG's budget says a first study of removing the tolls before 2042 is complete and was presented to its board.</li>
+</ul>
+
+<h2>Where Does the Toll Money Go?</h2>
+<p>SANDAG's budget for July 2026 through June 2027 estimates about $43.2 million in SR-125 toll revenue, before violation fees and interest. From its total SR-125 revenue, the agency plans to spend:</p>
+<ul>
+<li>About $25.1 million to run and maintain the road</li>
+<li>About $13.8 million on debt payments</li>
+<li>About $12.5 million on capital projects, including new tolling systems</li>
+</ul>
+<p>Those costs add up to slightly more than the year's revenue. The budget shows reserves covering the difference.</p>
+
+<h2>What Can I Do About Tolls Right Now?</h2>
+<p>All drivers on the toll road are required to pay. A few things can help:</p>
+<ul>
+<li><strong>Use FasTrak.</strong> SANDAG says FasTrak account holders get the best toll rate. Drivers who pay at the booth or pay later are charged more.</li>
+<li><strong>Ask about the monthly minimum.</strong> If you only use the road once in a while, know that a fee may apply when your monthly tolls are below a set amount.</li>
+<li><strong>Check the veterans program.</strong> Qualifying veterans can drive the SR-125 Toll Road free. It requires a SANDAG FasTrak account with a transponder and a vehicle with an eligible license plate, such as Disabled Veteran or Purple Heart. You must enroll first.</li>
+</ul>
+<p>Tolls depend on how far you drive and how you pay. For current rates or to enroll, contact SANDAG Customer Service at <a href="tel:+18888891515">888-889-1515</a> or visit <a href="https://www.sandag.org/projects-and-programs/roads-and-highways/fastrak" rel="noopener">SANDAG's FasTrak page</a>.</p>
+
+<h2>What Does This Mean if You Are Buying or Selling in Eastlake?</h2>
+<p>I can't tell you what ending the tolls would do to home values, and I won't guess. Here is what I would do:</p>
+<ul>
+<li><strong>If you are buying:</strong> Drive your commute both ways, with the toll road and without it. Then add the tolls to your monthly budget as they are today. Don't count on them ending by a certain year.</li>
+<li><strong>If you are selling:</strong> Buyers may ask about the 125. It is safer to share the current facts than to say the tolls are ending soon.</li>
+</ul>
+
+<h2>How Can I Follow It or Be Heard?</h2>
+<p>Decisions about the toll road go to the SANDAG Board of Directors, which is made up of elected officials from around the county. You can find meetings and agendas on the <a href="https://www.sandag.org/meetings-and-events/board-of-directors" rel="noopener">SANDAG Board of Directors page</a>.</p>
+<p>The next things to watch are the plan for paying off the bonds, which can start in 2027, and the study of road repairs.</p>
+
+<h2>Let's Talk About It</h2>
+<p>I have lived in Eastlake since 1987, and I remember <a href="/blog/eastlake-before-the-125-freeway">getting around before the 125 opened</a>. I'll keep following this one and share what I learn.</p>
+<p>Do you use the toll road, or do you take the long way around? And if your commute is part of a decision to buy, sell, or stay put, call or text me at <a href="tel:+16198516028">619-851-6028</a>.</p>
+<p><strong>Betty Torano, REALTOR®</strong><br>eXp Realty | DRE# 01922296<br><a href="/">SellingEastlake.com</a><br>Keeping It Simple, Keeping It Real!</p>
+<p><em>This article is general information, not legal, financial or investment advice. Toll plans and dates can change, so check with SANDAG for the latest.</em></p>
+<p class="post-sources"><strong>Sources:</strong> <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/funding/budget/sandag-program-budget-fy-2027.pdf" rel="noopener">SANDAG FY 2027 Program Budget, May 8, 2026</a>; <a href="https://ncpipeline.substack.com/p/sandag-sr-125-debt-plan" rel="noopener">North County Pipeline, September 15, 2026</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/about/about-SANDAG/legislative-program/2025-legislative-and-policy-program.pdf" rel="noopener">SANDAG 2025 Legislative Program (Resolution 2023-11)</a>; <a href="https://www.sandag.org/projects-and-programs/roads-and-highways/fastrak" rel="noopener">SANDAG FasTrak page</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/projects-and-programs/roads-and-highways/fastrak/fastrak-terms-and-conditions.pdf" rel="noopener">SANDAG FasTrak terms</a>; <a href="https://www.sandag.org/projects-and-programs/roads-and-highways/fastrak/veterans-toll-exemption-program" rel="noopener">SANDAG Veterans Toll Exemption Program</a>; <a href="https://www.sandag.org/-/media/SANDAG/Documents/PDF/projects-and-programs/borders-and-interregional-collaboration/binational/south-bay-expressway-sr-125-toll-fact-sheet-2017-12-01.pdf" rel="noopener">SANDAG South Bay Expressway fact sheet, 2017</a></p>`
 }
 ];

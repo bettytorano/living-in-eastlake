@@ -39,6 +39,7 @@ const SEO_TITLES = {
   "otay-ranch-village-13-homes-eastlake": "Otay Ranch Village 13: 2,750 Homes Proposed Near Eastlake",
   "san-diego-market-update-eastlake-dec-21-27-2026": "San Diego Market Update for Eastlake Homeowners: Dec 21 to 27",
   "lower-otay-lake-drinking-water-reservoir": "Lower Otay Lake: The Drinking Water Reservoir Near Eastlake",
+  "when-will-sr-125-tolls-end-eastlake": "When Will the SR-125 Tolls End? An Eastlake Update",
 };
 const ANSWERS = require("./post-answers");
 const tpl = read("about.html");
